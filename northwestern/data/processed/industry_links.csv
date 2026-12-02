@@ -6,7 +6,7 @@ A5014620636,Lin X. Chen,Chemistry,I1343180700,Intel (United States),US,1
 A5014620636,Lin X. Chen,Chemistry,I2801631255,ALBA Synchrotron (Spain),ES,1
 A5014620636,Lin X. Chen,Chemistry,I4210133143,Dow Chemical (United States),US,1
 A5014620636,Lin X. Chen,Chemistry,I4210119016,Industriale Chimica (Italy),IT,1
-A5059309194,William Dichtel,Chemistry,I3019562804,BASF (United States),US,4
+A5059309194,William Dichtel,Chemistry,I3019562804,BASF (United States),US,5
 A5059309194,William Dichtel,Chemistry,I4210107087,BASF (Germany),DE,2
 A5059309194,William Dichtel,Chemistry,I1316910977,DuPont (United States),US,1
 A5059309194,William Dichtel,Chemistry,I1343180700,Intel (United States),US,1
@@ -19,6 +19,7 @@ A5038226707,Vinayak P. Dravid,Chemistry,I1343180700,Intel (United States),US,3
 A5038226707,Vinayak P. Dravid,Chemistry,I4210143835,Babcock & Wilcox (United States),US,2
 A5038226707,Vinayak P. Dravid,Chemistry,I2250650973,Samsung (South Korea),KR,2
 A5038226707,Vinayak P. Dravid,Chemistry,I4387156034,Hitachi High-Tech (Japan),JP,2
+A5038226707,Vinayak P. Dravid,Chemistry,I4210103651,Oxford Instruments (United States),US,2
 A5038226707,Vinayak P. Dravid,Chemistry,I4210100528,ENN (China),CN,1
 A5038226707,Vinayak P. Dravid,Chemistry,I4405273934,"Furukawa Co., Ltd. (Japan)",JP,1
 A5038226707,Vinayak P. Dravid,Chemistry,I4387153127,DECTRIS (Switzerland),CH,1
@@ -32,9 +33,9 @@ A5038226707,Vinayak P. Dravid,Chemistry,I4210165351,Toyota Central Research and 
 A5038226707,Vinayak P. Dravid,Chemistry,I4210106284,Cabot Microelectronics (United States),US,1
 A5038226707,Vinayak P. Dravid,Chemistry,I4210088555,Abbott (United States),US,1
 A5038226707,Vinayak P. Dravid,Chemistry,I13383945,Exponent (United States),US,1
-A5038226707,Vinayak P. Dravid,Chemistry,I4210103651,Oxford Instruments (United States),US,1
 A5038226707,Vinayak P. Dravid,Chemistry,I65143321,Hitachi (Japan),JP,1
-A5017714289,Omar Farha,Chemistry,I114662689,Leidos (United States),US,11
+A5038226707,Vinayak P. Dravid,Chemistry,I4210121352,Western Digital (United States),US,1
+A5017714289,Omar Farha,Chemistry,I114662689,Leidos (United States),US,12
 A5017714289,Omar Farha,Chemistry,I4210133143,Dow Chemical (United States),US,5
 A5017714289,Omar Farha,Chemistry,I1343180700,Intel (United States),US,3
 A5017714289,Omar Farha,Chemistry,I4210114347,Rigaku (Japan),JP,3
@@ -46,14 +47,14 @@ A5017714289,Omar Farha,Chemistry,I4405263817,"Nuflare Technology, Inc. (Japan)",
 A5017714289,Omar Farha,Chemistry,I4210099606,Mitsubishi Chemical Group Science and Technology Research Center (Japan),JP,1
 A5017714289,Omar Farha,Chemistry,I1341412227,IBM (United States),US,1
 A5017714289,Omar Farha,Chemistry,I4387153498,SandboxAQ,US,1
-A5017714289,Omar Farha,Chemistry,I4405263678,Zap Energy Inc. (United States),US,1
-A5017714289,Omar Farha,Chemistry,I4405276056,Japan Energy Inc. (Japan),JP,1
 A5017714289,Omar Farha,Chemistry,I923382979,ExxonMobil (United States),US,1
 A5017714289,Omar Farha,Chemistry,I4210089069,Rigaku (United States),US,1
 A5017714289,Omar Farha,Chemistry,I4210093665,Toyota Motor North America (United States),US,1
 A5017714289,Omar Farha,Chemistry,I4210097777,China General Nuclear Power Corporation (China),CN,1
 A5017714289,Omar Farha,Chemistry,I1285764155,"Merck & Co., Inc., Rahway, NJ, USA (United States)",US,1
 A5017714289,Omar Farha,Chemistry,I137594350,Infineon Technologies (Germany),DE,1
+A5017714289,Omar Farha,Chemistry,I4210143841,Saudi Aramco (Saudi Arabia),SA,1
+A5017714289,Omar Farha,Chemistry,I4210159212,Braskem (Brazil),BR,1
 A5017714289,Omar Farha,Chemistry,I880747138,Science Applications International Corporation (United States),US,1
 A5062707882,James D. Gaynor,Chemistry,I4210088495,Q Chem (United States),US,1
 A5054512446,Franz M. Geiger,Chemistry,I4210111149,Aerodyne Research,US,4
@@ -66,7 +67,7 @@ A5076257090,Nathan Gianneschi,Chemistry,I1316910977,DuPont (United States),US,1
 A5076257090,Nathan Gianneschi,Chemistry,I4210126295,Charles River Laboratories (United States),US,1
 A5076257090,Nathan Gianneschi,Chemistry,I4210154457,Elevance Renewable Sciences (United States),US,1
 A5076257090,Nathan Gianneschi,Chemistry,I183934855,Genentech,US,1
-A5009290154,Sossina Haile,Chemistry,I1283103587,AT&T (United States),US,8
+A5009290154,Sossina Haile,Chemistry,I1283103587,AT&T (United States),US,7
 A5009290154,Sossina Haile,Chemistry,I4210164962,SAFCell (United States),US,2
 A5009290154,Sossina Haile,Chemistry,I1338503839,Corning (United States),US,1
 A5009290154,Sossina Haile,Chemistry,I1340755506,3M (United States),US,1
@@ -75,7 +76,6 @@ A5009290154,Sossina Haile,Chemistry,I4210134512,GE Global Research (United State
 A5009290154,Sossina Haile,Chemistry,I4210165351,Toyota Central Research and Development Laboratories (Japan),JP,1
 A5009290154,Sossina Haile,Chemistry,I4210143896,Citrine Informatics (United States),US,1
 A5009290154,Sossina Haile,Chemistry,I13383945,Exponent (United States),US,1
-A5009290154,Sossina Haile,Chemistry,I4210140248,Saint-Gobain (United States),US,1
 A5009290154,Sossina Haile,Chemistry,I1306686416,RTX (United States),US,1
 A5009290154,Sossina Haile,Chemistry,I4210120115,Robert Bosch (United States),US,1
 A5048958731,Songi Han,Chemistry,I129923673,JEOL (Japan),JP,2
@@ -89,9 +89,8 @@ A5048958731,Songi Han,Chemistry,I4210127742,SyMO-Chem (Netherlands),NL,1
 A5048958731,Songi Han,Chemistry,I4210093450,JEOL (United States),US,1
 A5020649130,Mark C. Hersam,Chemistry,I4210158803,Rigetti Computing (United States),US,10
 A5020649130,Mark C. Hersam,Chemistry,I4210095831,Flexterra (United States),US,8
-A5020649130,Mark C. Hersam,Chemistry,I4210158237,UES (United States),US,5
-A5020649130,Mark C. Hersam,Chemistry,I1341412227,IBM (United States),US,4
-A5020649130,Mark C. Hersam,Chemistry,I4210159399,Universal Technology Corporation (United States),US,2
+A5020649130,Mark C. Hersam,Chemistry,I1341412227,IBM (United States),US,5
+A5020649130,Mark C. Hersam,Chemistry,I4210158237,UES (United States),US,4
 A5020649130,Mark C. Hersam,Chemistry,I4210151687,Optomec (United States),US,2
 A5020649130,Mark C. Hersam,Chemistry,I1291425158,Google (United States),US,1
 A5020649130,Mark C. Hersam,Chemistry,I4387152956,Alcatel-Lucent (France),FR,1
@@ -100,7 +99,7 @@ A5020649130,Mark C. Hersam,Chemistry,I4210120917,Taiwan Semiconductor Manufactur
 A5020649130,Mark C. Hersam,Chemistry,I1316910977,DuPont (United States),US,1
 A5020649130,Mark C. Hersam,Chemistry,I4210096421,Smith & Nephew (United States),US,1
 A5020649130,Mark C. Hersam,Chemistry,I4210129714,Smith & Nephew (United Kingdom),GB,1
-A5020649130,Mark C. Hersam,Chemistry,I1283155146,Panasonic (Japan),JP,1
+A5020649130,Mark C. Hersam,Chemistry,I1283155146,Panasonic Holdings Corporation (Japan),JP,1
 A5020649130,Mark C. Hersam,Chemistry,I2801046243,Photon Etc (Canada),CA,1
 A5020649130,Mark C. Hersam,Chemistry,I4210094826,OmniVision Technologies (United States),US,1
 A5020649130,Mark C. Hersam,Chemistry,I4210108354,AMO (Germany),DE,1
@@ -108,13 +107,17 @@ A5020649130,Mark C. Hersam,Chemistry,I4210142164,Thorlabs (United States),US,1
 A5020649130,Mark C. Hersam,Chemistry,I4210153656,Holst Centre (Netherlands),NL,1
 A5020649130,Mark C. Hersam,Chemistry,I4210153902,Siemens Healthineers (Germany),DE,1
 A5020649130,Mark C. Hersam,Chemistry,I4210160558,NanoIntegris (United States),US,1
+A5020649130,Mark C. Hersam,Chemistry,I2250955327,Huawei Technologies (China),CN,1
+A5020649130,Mark C. Hersam,Chemistry,I4210087036,BeDimensional (Italy),IT,1
 A5020649130,Mark C. Hersam,Chemistry,I4210160712,Surflay Nanotec (Germany),DE,1
 A5020649130,Mark C. Hersam,Chemistry,I4210127761,Novalia (United Kingdom),GB,1
+A5020649130,Mark C. Hersam,Chemistry,I4210121352,Western Digital (United States),US,1
 A5020649130,Mark C. Hersam,Chemistry,I82514191,Honeywell (United States),US,1
 A5020649130,Mark C. Hersam,Chemistry,I2250650973,Samsung (South Korea),KR,1
 A5020649130,Mark C. Hersam,Chemistry,I1343180700,Intel (United States),US,1
 A5020649130,Mark C. Hersam,Chemistry,I4210085863,John Wiley & Sons (Germany),DE,1
 A5020649130,Mark C. Hersam,Chemistry,I4210099288,Nanion (Germany),DE,1
+A5020649130,Mark C. Hersam,Chemistry,I4210159399,Universal Technology Corporation (United States),US,1
 A5020649130,Mark C. Hersam,Chemistry,I4210120115,Robert Bosch (United States),US,1
 A5020649130,Mark C. Hersam,Chemistry,I889804353,Robert Bosch (Germany),DE,1
 A5089695755,Brian M. Hoffman,Chemistry,I1316910977,DuPont (United States),US,5
@@ -140,14 +143,13 @@ A5074510664,Joseph T. Hupp,Chemistry,I4210164962,SAFCell (United States),US,1
 A5074510664,Joseph T. Hupp,Chemistry,I1316910977,DuPont (United States),US,1
 A5074510664,Joseph T. Hupp,Chemistry,I1341412227,IBM (United States),US,1
 A5074510664,Joseph T. Hupp,Chemistry,I880747138,Science Applications International Corporation (United States),US,1
-A5091361929,Julia Kalow,Chemistry,I4210158237,UES (United States),US,3
 A5091361929,Julia Kalow,Chemistry,I1285764155,"Merck & Co., Inc., Rahway, NJ, USA (United States)",US,2
+A5091361929,Julia Kalow,Chemistry,I4210158237,UES (United States),US,2
 A5091361929,Julia Kalow,Chemistry,I4210123694,Spectral Energies (United States),US,1
 A5091361929,Julia Kalow,Chemistry,I4210111320,Independence Science (United States),US,1
-A5035758112,Mercouri Kanatzidis,Chemistry,I4210116472,Radiation Monitoring Devices (United States),US,9
+A5035758112,Mercouri Kanatzidis,Chemistry,I4210116472,Radiation Monitoring Devices (United States),US,8
 A5035758112,Mercouri Kanatzidis,Chemistry,I4210099606,Mitsubishi Chemical Group Science and Technology Research Center (Japan),JP,7
 A5035758112,Mercouri Kanatzidis,Chemistry,I4405256118,Rockwell International (United States),US,3
-A5035758112,Mercouri Kanatzidis,Chemistry,I4210099181,II-VI (United States),US,2
 A5035758112,Mercouri Kanatzidis,Chemistry,I103084370,Total (France),FR,2
 A5035758112,Mercouri Kanatzidis,Chemistry,I4210134512,GE Global Research (United States),US,1
 A5035758112,Mercouri Kanatzidis,Chemistry,I4210143896,Citrine Informatics (United States),US,1
@@ -155,6 +157,7 @@ A5035758112,Mercouri Kanatzidis,Chemistry,I4210124393,NanoAl (United States),US,
 A5035758112,Mercouri Kanatzidis,Chemistry,I4210095831,Flexterra (United States),US,1
 A5035758112,Mercouri Kanatzidis,Chemistry,I4210100528,ENN (China),CN,1
 A5035758112,Mercouri Kanatzidis,Chemistry,I4405273934,"Furukawa Co., Ltd. (Japan)",JP,1
+A5035758112,Mercouri Kanatzidis,Chemistry,I4210099181,II-VI (United States),US,1
 A5035758112,Mercouri Kanatzidis,Chemistry,I1343953105,General Dynamics (United States),US,1
 A5035758112,Mercouri Kanatzidis,Chemistry,I4210131320,LG (South Korea),KR,1
 A5035758112,Mercouri Kanatzidis,Chemistry,I4405267125,"Xiamen Innovax Biotech Co., Ltd. (China)",CN,1
@@ -167,7 +170,7 @@ A5035758112,Mercouri Kanatzidis,Chemistry,I2801631255,ALBA Synchrotron (Spain),E
 A5035758112,Mercouri Kanatzidis,Chemistry,I82514191,Honeywell (United States),US,1
 A5076257201,Neil Kelleher,Chemistry,I4210142480,Thermo Fisher Scientific (United States),US,23
 A5076257201,Neil Kelleher,Chemistry,I4210153897,Thermo Fisher Scientific (Germany),DE,8
-A5076257201,Neil Kelleher,Chemistry,I4210135531,Intact Genomics (United States),US,7
+A5076257201,Neil Kelleher,Chemistry,I4210135531,Intact Genomics (United States),US,8
 A5076257201,Neil Kelleher,Chemistry,I4210129925,Spectroswiss (Switzerland),CH,5
 A5076257201,Neil Kelleher,Chemistry,I183934855,Genentech,US,5
 A5076257201,Neil Kelleher,Chemistry,I193170854,Bruker (United States),US,3
@@ -200,27 +203,32 @@ A5076257201,Neil Kelleher,Chemistry,I4387152321,Ichor Life Sciences (United Stat
 A5076257201,Neil Kelleher,Chemistry,I189090001,Novo Nordisk (Denmark),DK,1
 A5076257201,Neil Kelleher,Chemistry,I4210094870,Branston (United Kingdom),GB,1
 A5023006306,Shana Kelley,Chemistry,I4405264150,cTRL Therapeutics (United States),US,2
+A5023006306,Shana Kelley,Chemistry,I4210121800,Chan Zuckerberg Initiative (United States),US,2
 A5023006306,Shana Kelley,Chemistry,I83308685,Canadian Light Source (Canada),CA,2
 A5023006306,Shana Kelley,Chemistry,I4210105028,Total (United States),US,1
-A5023006306,Shana Kelley,Chemistry,I4210129326,3M (Canada),CA,1
 A5023006306,Shana Kelley,Chemistry,I138285227,Agilent Technologies (United States),US,1
 A5023006306,Shana Kelley,Chemistry,I4210159579,Epic Sciences (United States),US,1
 A5023006306,Shana Kelley,Chemistry,I4210120547,Toyota Motor Corporation (Belgium),BE,1
 A5023006306,Shana Kelley,Chemistry,I65143321,Hitachi (Japan),JP,1
-A5059453524,Christian Malapit,Chemistry,I4210160255,Boehringer Ingelheim (United States),US,10
+A5023006306,Shana Kelley,Chemistry,I1290206253,Microsoft (United States),US,1
+A5023006306,Shana Kelley,Chemistry,I1291425158,Google (United States),US,1
+A5023006306,Shana Kelley,Chemistry,I183934855,Genentech,US,1
+A5023006306,Shana Kelley,Chemistry,I4405261977,Calico Life Sciences,US,1
+A5059453524,Christian Malapit,Chemistry,I4210160255,Boehringer Ingelheim (United States),US,7
 A5059453524,Christian Malapit,Chemistry,I4210091812,Bristol-Myers Squibb (United States),US,2
 A5059453524,Christian Malapit,Chemistry,I4210096784,Syngenta (United States),US,2
 A5059453524,Christian Malapit,Chemistry,I1285764155,"Merck & Co., Inc., Rahway, NJ, USA (United States)",US,1
-A5000731301,Tobin J. Marks,Chemistry,I4210095831,Flexterra (United States),US,79
-A5000731301,Tobin J. Marks,Chemistry,I4210133143,Dow Chemical (United States),US,10
+A5000731301,Tobin J. Marks,Chemistry,I4210095831,Flexterra (United States),US,78
+A5000731301,Tobin J. Marks,Chemistry,I4210133143,Dow Chemical (United States),US,9
 A5000731301,Tobin J. Marks,Chemistry,I4387152956,Alcatel-Lucent (France),FR,6
 A5000731301,Tobin J. Marks,Chemistry,I1316910977,DuPont (United States),US,4
 A5000731301,Tobin J. Marks,Chemistry,I4210159451,Kodak (United States),US,3
-A5000731301,Tobin J. Marks,Chemistry,I4210150951,Shell (United States),US,3
+A5000731301,Tobin J. Marks,Chemistry,I7923278,Shell (Netherlands),NL,3
 A5000731301,Tobin J. Marks,Chemistry,I82514191,Honeywell (United States),US,3
 A5000731301,Tobin J. Marks,Chemistry,I19370010,Orange (France),FR,2
 A5000731301,Tobin J. Marks,Chemistry,I4210127541,Wanhua Chemical (China),CN,2
 A5000731301,Tobin J. Marks,Chemistry,I106994412,Sinopec (China),CN,2
+A5000731301,Tobin J. Marks,Chemistry,I4210150951,Shell (United States),US,2
 A5000731301,Tobin J. Marks,Chemistry,I1332737386,General Electric (United States),US,2
 A5000731301,Tobin J. Marks,Chemistry,I4210113028,Air Products (United States),US,1
 A5000731301,Tobin J. Marks,Chemistry,I4210131595,Haldor Topsoe (Denmark),DK,1
@@ -248,8 +256,8 @@ A5082900597,Thomas J. Meade,Chemistry,I4210114950,ReNeuron (United Kingdom),GB,1
 A5082900597,Thomas J. Meade,Chemistry,I880747138,Science Applications International Corporation (United States),US,1
 A5082900597,Thomas J. Meade,Chemistry,I1343180700,Intel (United States),US,1
 A5055829204,Chad Mirkin,Chemistry,I4210109337,Exicure (United States),US,4
-A5055829204,Chad Mirkin,Chemistry,I4210113028,Air Products (United States),US,2
 A5055829204,Chad Mirkin,Chemistry,I4210158237,UES (United States),US,2
+A5055829204,Chad Mirkin,Chemistry,I4210113028,Air Products (United States),US,1
 A5055829204,Chad Mirkin,Chemistry,I1343180700,Intel (United States),US,1
 A5055829204,Chad Mirkin,Chemistry,I196151661,Latham & Watkins (United States),US,1
 A5055829204,Chad Mirkin,Chemistry,I4210133143,Dow Chemical (United States),US,1
@@ -263,17 +271,16 @@ A5055829204,Chad Mirkin,Chemistry,I4387152748,Harris (United States),US,1
 A5055829204,Chad Mirkin,Chemistry,I1332737386,General Electric (United States),US,1
 A5055829204,Chad Mirkin,Chemistry,I4210134512,GE Global Research (United States),US,1
 A5055829204,Chad Mirkin,Chemistry,I4405271084,Safran Aircraft Engines (France),FR,1
+A5033408065,Milan Mrksich,Chemistry,I4210140816,Gilead Sciences (United States),US,1
 A5033408065,Milan Mrksich,Chemistry,I4405272585,MilliporeSigma (United States),US,1
+A5033408065,Milan Mrksich,Chemistry,I183934855,Genentech,US,1
 A5033408065,Milan Mrksich,Chemistry,I186523950,Regeneron (United States),US,1
 A5033408065,Milan Mrksich,Chemistry,I4210142480,Thermo Fisher Scientific (United States),US,1
-A5033408065,Milan Mrksich,Chemistry,I4210140816,Gilead Sciences (United States),US,1
-A5033408065,Milan Mrksich,Chemistry,I183934855,Genentech,US,1
 A5028628554,SonBinh T. Nguyen,Chemistry,I4210133143,Dow Chemical (United States),US,10
 A5028628554,SonBinh T. Nguyen,Chemistry,I1316910977,DuPont (United States),US,3
 A5028628554,SonBinh T. Nguyen,Chemistry,I4210128932,Cygnus (United States),US,1
 A5039139529,Teri W. Odom,Chemistry,I1343180700,Intel (United States),US,3
 A5039139529,Teri W. Odom,Chemistry,I3018075036,Sanofi (France),FR,1
-A5039139529,Teri W. Odom,Chemistry,I4210144024,Trillium Therapeutics (Canada),CA,1
 A5068153815,Monica Olvera de la Cruz,Chemistry,I1341412227,IBM (United States),US,2
 A5068153815,Monica Olvera de la Cruz,Chemistry,I28304128,Alcoa (United States),US,1
 A5068153815,Monica Olvera de la Cruz,Chemistry,I4210095831,Flexterra (United States),US,1
@@ -287,31 +294,30 @@ A5061016431,Kenneth R. Poeppelmeier,Chemistry,I4387156175,BIOVIA,US,1
 A5061016431,Kenneth R. Poeppelmeier,Chemistry,I1332737386,General Electric (United States),US,1
 A5061016431,Kenneth R. Poeppelmeier,Chemistry,I4210113028,Air Products (United States),US,1
 A5061016431,Kenneth R. Poeppelmeier,Chemistry,I4210095831,Flexterra (United States),US,1
-A5045551635,John A. Rogers,Chemistry,I4210132936,MC10 (United States),US,30
+A5045551635,John A. Rogers,Chemistry,I4210132936,MC10 (United States),US,25
 A5045551635,John A. Rogers,Chemistry,I4210114949,Sibel (United States),US,22
 A5045551635,John A. Rogers,Chemistry,I4387152956,Alcatel-Lucent (France),FR,20
-A5045551635,John A. Rogers,Chemistry,I4210089462,Wearifi (United States),US,15
-A5045551635,John A. Rogers,Chemistry,I4210163783,L'Oreal (United States),US,11
+A5045551635,John A. Rogers,Chemistry,I4210089462,Wearifi (United States),US,13
 A5045551635,John A. Rogers,Chemistry,I2250650973,Samsung (South Korea),KR,10
+A5045551635,John A. Rogers,Chemistry,I4210163783,L'Oreal (United States),US,10
 A5045551635,John A. Rogers,Chemistry,I1316910977,DuPont (United States),US,9
 A5045551635,John A. Rogers,Chemistry,I4405272572,Samsung Display (South Korea),KR,7
-A5045551635,John A. Rogers,Chemistry,I4210133143,Dow Chemical (United States),US,6
 A5045551635,John A. Rogers,Chemistry,I14285755,L'Oréal (France),FR,6
+A5045551635,John A. Rogers,Chemistry,I4210133143,Dow Chemical (United States),US,5
 A5045551635,John A. Rogers,Chemistry,I4210126676,Omega Optics (United States),US,4
-A5045551635,John A. Rogers,Chemistry,I4210115317,"Toray Industries, Inc. (Japan)",JP,4
 A5045551635,John A. Rogers,Chemistry,I4210137004,OFS (United States),US,4
 A5045551635,John A. Rogers,Chemistry,I1341412227,IBM (United States),US,3
-A5045551635,John A. Rogers,Chemistry,I150491032,Photronics (United States),US,3
 A5045551635,John A. Rogers,Chemistry,I1283103587,AT&T (United States),US,3
-A5045551635,John A. Rogers,Chemistry,I200576644,HRL Laboratories (United States),US,3
 A5045551635,John A. Rogers,Chemistry,I4405259277,Samsung Electronics (South Korea),KR,3
-A5045551635,John A. Rogers,Chemistry,I4210139455,J.A. Woollam Company (United States),US,3
+A5045551635,John A. Rogers,Chemistry,I4210115317,"Toray Industries, Inc. (Japan)",JP,3
 A5045551635,John A. Rogers,Chemistry,I4405267170,"Rhaeos, Inc. (United States)",US,2
 A5045551635,John A. Rogers,Chemistry,I4405259804,BlueHalo (United States),US,2
 A5045551635,John A. Rogers,Chemistry,I4210165836,Brooks Automation (United States),US,2
 A5045551635,John A. Rogers,Chemistry,I4210100211,E Ink (United States),US,2
+A5045551635,John A. Rogers,Chemistry,I150491032,Photronics (United States),US,2
 A5045551635,John A. Rogers,Chemistry,I4210157255,Maruho (Japan),JP,2
 A5045551635,John A. Rogers,Chemistry,I2738502077,Nokia (Finland),FI,2
+A5045551635,John A. Rogers,Chemistry,I200576644,HRL Laboratories (United States),US,2
 A5045551635,John A. Rogers,Chemistry,I1322087612,Alcatel Lucent (Germany),DE,2
 A5045551635,John A. Rogers,Chemistry,I63533367,General Atomics (United States),US,2
 A5045551635,John A. Rogers,Chemistry,I2948394018,Northrop Grumman (United States),US,2
@@ -320,6 +326,7 @@ A5045551635,John A. Rogers,Chemistry,I4399598381,Samsung Advanced Institute of T
 A5045551635,John A. Rogers,Chemistry,I74680897,Procter & Gamble (United States),US,2
 A5045551635,John A. Rogers,Chemistry,I4210126295,Charles River Laboratories (United States),US,2
 A5045551635,John A. Rogers,Chemistry,I4210104535,Survice Engineering (United States),US,2
+A5045551635,John A. Rogers,Chemistry,I4210139455,J.A. Woollam Company (United States),US,2
 A5045551635,John A. Rogers,Chemistry,I4210155256,Sotera Defense Solutions (United States),US,2
 A5045551635,John A. Rogers,Chemistry,I4210164777,NextGen Aeronautics (United States),US,2
 A5045551635,John A. Rogers,Chemistry,I4405266992,"Disc Medicine, Inc. (United States)",US,1
@@ -349,6 +356,7 @@ A5045551635,John A. Rogers,Chemistry,I1320553840,Amgen (United States),US,1
 A5045551635,John A. Rogers,Chemistry,I183934855,Genentech,US,1
 A5045551635,John A. Rogers,Chemistry,I4210120307,"Ginkgo Bioworks, Inc. (United States)",US,1
 A5045551635,John A. Rogers,Chemistry,I4210128647,Human Longevity (United States),US,1
+A5045551635,John A. Rogers,Chemistry,I4405291123,iCarbonX (China),CN,1
 A5045551635,John A. Rogers,Chemistry,I4210118680,Cambridge Intellectual Property (United Kingdom),GB,1
 A5045551635,John A. Rogers,Chemistry,I4210146227,Innovative Technology and Science (United Kingdom),GB,1
 A5045551635,John A. Rogers,Chemistry,I864088423,Veeco (United States),US,1
@@ -358,7 +366,7 @@ A5045551635,John A. Rogers,Chemistry,I1333370159,Motorola (United States),US,1
 A5000721117,Amy Rosenzweig,Chemistry,I4210092423,Ohmx (United States),US,1
 A5000721117,Amy Rosenzweig,Chemistry,I4210147249,Geosyntec Consultants (United States),US,1
 A5000721117,Amy Rosenzweig,Chemistry,I4210138441,Protabit (United States),US,1
-A5054680242,Ted Sargent,Chemistry,I83308685,Canadian Light Source (Canada),CA,25
+A5054680242,Ted Sargent,Chemistry,I83308685,Canadian Light Source (Canada),CA,24
 A5054680242,Ted Sargent,Chemistry,I153908563,Nortel (Canada),CA,15
 A5054680242,Ted Sargent,Chemistry,I4399598381,Samsung Advanced Institute of Technology (South Korea),KR,6
 A5054680242,Ted Sargent,Chemistry,I4405259277,Samsung Electronics (South Korea),KR,6
@@ -368,12 +376,13 @@ A5054680242,Ted Sargent,Chemistry,I4210120547,Toyota Motor Corporation (Belgium)
 A5054680242,Ted Sargent,Chemistry,I4210105028,Total (United States),US,4
 A5054680242,Ted Sargent,Chemistry,I4401726765,PG&E Corporation (United States),US,4
 A5054680242,Ted Sargent,Chemistry,I2250650973,Samsung (South Korea),KR,4
+A5054680242,Ted Sargent,Chemistry,I4405288929,CERT Systems (Canada),CA,3
 A5054680242,Ted Sargent,Chemistry,I4210122041,Total (Belgium),BE,3
 A5054680242,Ted Sargent,Chemistry,I4210114444,Meta (United States),US,3
 A5054680242,Ted Sargent,Chemistry,I106994412,Sinopec (China),CN,3
+A5054680242,Ted Sargent,Chemistry,I4210150951,Shell (United States),US,3
 A5054680242,Ted Sargent,Chemistry,I7923278,Shell (Netherlands),NL,3
 A5054680242,Ted Sargent,Chemistry,I4210143841,Saudi Aramco (Saudi Arabia),SA,3
-A5054680242,Ted Sargent,Chemistry,I4210150951,Shell (United States),US,2
 A5054680242,Ted Sargent,Chemistry,I4210117178,Trojan Technologies (Canada),CA,2
 A5054680242,Ted Sargent,Chemistry,I4210106035,STMicroelectronics (United States),US,2
 A5054680242,Ted Sargent,Chemistry,I4210155597,Shell (Qatar),QA,2
@@ -383,9 +392,10 @@ A5054680242,Ted Sargent,Chemistry,I103084370,Total (France),FR,1
 A5054680242,Ted Sargent,Chemistry,I4210117026,Guangzhou Chemistry (China),CN,1
 A5054680242,Ted Sargent,Chemistry,I4210127875,Nvidia (United States),US,1
 A5054680242,Ted Sargent,Chemistry,I4405263132,PsiQuantum (United States),US,1
+A5054680242,Ted Sargent,Chemistry,I4405292894,Electro Carbon (Canada),CA,1
 A5054680242,Ted Sargent,Chemistry,I135218257,Swiss Center for Electronics and Microtechnology (Switzerland),CH,1
 A5054680242,Ted Sargent,Chemistry,I1341412227,IBM (United States),US,1
-A5054680242,Ted Sargent,Chemistry,I1283155146,Panasonic (Japan),JP,1
+A5054680242,Ted Sargent,Chemistry,I1283155146,Panasonic Holdings Corporation (Japan),JP,1
 A5054680242,Ted Sargent,Chemistry,I2801046243,Photon Etc (Canada),CA,1
 A5054680242,Ted Sargent,Chemistry,I4210094826,OmniVision Technologies (United States),US,1
 A5054680242,Ted Sargent,Chemistry,I4210108354,AMO (Germany),DE,1
@@ -395,10 +405,9 @@ A5054680242,Ted Sargent,Chemistry,I4210153902,Siemens Healthineers (Germany),DE,
 A5054680242,Ted Sargent,Chemistry,I4210115038,Huawei Technologies (Canada),CA,1
 A5054680242,Ted Sargent,Chemistry,I4210160618,Huawei Technologies (United Kingdom),GB,1
 A5054680242,Ted Sargent,Chemistry,I4210087036,BeDimensional (Italy),IT,1
-A5054680242,Ted Sargent,Chemistry,I4210129326,3M (Canada),CA,1
 A5054680242,Ted Sargent,Chemistry,I4210091818,Eaton (United States),US,1
+A5054680242,Ted Sargent,Chemistry,I4210094045,Shell (India),IN,1
 A5054680242,Ted Sargent,Chemistry,I2251713219,NTT (Japan),JP,1
-A5054680242,Ted Sargent,Chemistry,I62856769,Saudi Aramco (United States),US,1
 A5054680242,Ted Sargent,Chemistry,I4210092529,Giner (United States),US,1
 A5054680242,Ted Sargent,Chemistry,I4210144978,Xergy (United States),US,1
 A5054680242,Ted Sargent,Chemistry,I1316910977,DuPont (United States),US,1
@@ -423,19 +432,19 @@ A5064735594,George C. Schatz,Chemistry,I1332737386,General Electric (United Stat
 A5064735594,George C. Schatz,Chemistry,I4210134512,GE Global Research (United States),US,1
 A5064735594,George C. Schatz,Chemistry,I4210165005,BioElectronics (United States),US,1
 A5064735594,George C. Schatz,Chemistry,I4210129483,Eloret (United States),US,1
-A5064735594,George C. Schatz,Chemistry,I4210144024,Trillium Therapeutics (Canada),CA,1
 A5064735594,George C. Schatz,Chemistry,I4210139253,Oxonica (United States),US,1
 A5064735594,George C. Schatz,Chemistry,I4210155444,InDevR (United States),US,1
 A5064735594,George C. Schatz,Chemistry,I4210135132,Cambridge University Press,GB,1
 A5064735594,George C. Schatz,Chemistry,I4210101821,Nanohmics (United States),US,1
 A5041041100,Karl A. Scheidt,Chemistry,I4210133143,Dow Chemical (United States),US,4
+A5041041100,Karl A. Scheidt,Chemistry,I4405292768,Pergamon Press (United Kingdom),GB,1
+A5029331756,Ali Shilatifard,Chemistry,I4405288117,Affinium Pharmaceuticals (Canada),CA,2
 A5029331756,Ali Shilatifard,Chemistry,I4396570585,Leidos Biomedical Research Inc. (United States),US,2
 A5029331756,Ali Shilatifard,Chemistry,I1320553840,Amgen (United States),US,2
 A5029331756,Ali Shilatifard,Chemistry,I4210107180,Progenra (United States),US,1
 A5029331756,Ali Shilatifard,Chemistry,I108865366,Human Genome Sciences (United States),US,1
 A5029331756,Ali Shilatifard,Chemistry,I4210142404,BioRankings (United States),US,1
 A5029331756,Ali Shilatifard,Chemistry,I1341412227,IBM (United States),US,1
-A5029331756,Ali Shilatifard,Chemistry,I4210087304,Inflamax Research (Canada),CA,1
 A5036064752,Richard B. Silverman,Chemistry,I4210131724,Lysosomal Therapeutics (United States),US,1
 A5036064752,Richard B. Silverman,Chemistry,I180857899,Pfizer (United States),US,1
 A5036064752,Richard B. Silverman,Chemistry,I4210166081,Ovid Therapeutics (United States),US,1
@@ -454,6 +463,7 @@ A5079222349,Samuel I. Stupp,Chemistry,I1301102746,Renault (France),FR,1
 A5048157208,Dayne Swearer,Chemistry,I4210160296,IERUS Technologies (United States),US,2
 A5048157208,Dayne Swearer,Chemistry,I4210128339,NanoComposix (United States),US,1
 A5065234406,Igal Szleifer,Chemistry,I7923278,Shell (Netherlands),NL,2
+A5065234406,Igal Szleifer,Chemistry,I4210107087,BASF (Germany),DE,1
 A5065234406,Igal Szleifer,Chemistry,I923382979,ExxonMobil (United States),US,1
 A5065234406,Igal Szleifer,Chemistry,I4210127910,Lubrizol Life Science Health (United States),US,1
 A5065234406,Igal Szleifer,Chemistry,I4210142480,Thermo Fisher Scientific (United States),US,1
@@ -463,7 +473,6 @@ A5063010516,Regan J. Thomson,Chemistry,I4210107453,Tofwerk (Switzerland),CH,1
 A5072522213,Michael R. Wasielewski,Chemistry,I4210095831,Flexterra (United States),US,8
 A5072522213,Michael R. Wasielewski,Chemistry,I1343180700,Intel (United States),US,4
 A5072522213,Michael R. Wasielewski,Chemistry,I4210099606,Mitsubishi Chemical Group Science and Technology Research Center (Japan),JP,3
-A5072522213,Michael R. Wasielewski,Chemistry,I4405253794,Elsevier BV (Netherlands),NL,1
 A5072522213,Michael R. Wasielewski,Chemistry,I1343953105,General Dynamics (United States),US,1
 A5072522213,Michael R. Wasielewski,Chemistry,I4210104675,Rigaku (United Kingdom),GB,1
 A5079750663,Hao Zhang,Chemistry,I2948394018,Northrop Grumman (United States),US,3
@@ -492,7 +501,6 @@ A5073544378,Luís A. Nunes Amaral,Applied Mathematics (ESAM),I4405252793,Datasco
 A5073544378,Luís A. Nunes Amaral,Applied Mathematics (ESAM),I4210099606,Mitsubishi Chemical Group Science and Technology Research Center (Japan),JP,1
 A5073544378,Luís A. Nunes Amaral,Applied Mathematics (ESAM),I1292974536,Ford Motor Company (United States),US,1
 A5073544378,Luís A. Nunes Amaral,Applied Mathematics (ESAM),I4210134091,Yahoo (United States),US,1
-A5073544378,Luís A. Nunes Amaral,Applied Mathematics (ESAM),I182003036,IDEO (United States),US,1
 A5008106076,Alvin Bayliss,Applied Mathematics (ESAM),I923382979,ExxonMobil (United States),US,15
 A5008106076,Alvin Bayliss,Applied Mathematics (ESAM),I4210150911,Analytical Services & Materials (United States),US,8
 A5008106076,Alvin Bayliss,Applied Mathematics (ESAM),I4210085870,ViGYAN (United States),US,7
@@ -558,6 +566,7 @@ A5039466244,William Halperin,Physics & Astronomy,I193170854,Bruker (United State
 A5035306674,Vicky Kalogera,Physics & Astronomy,I1290206253,Microsoft (United States),US,1
 A5034009980,Archana Kamal,Physics & Astronomy,I1306686416,RTX (United States),US,4
 A5034009980,Archana Kamal,Physics & Astronomy,I1341412227,IBM (United States),US,2
+A5034009980,Archana Kamal,Physics & Astronomy,I4210166406,Quantum Technologies (Sweden),SE,1
 A5034009980,Archana Kamal,Physics & Astronomy,I4210115805,Keysight Technologies (United States),US,1
 A5034009980,Archana Kamal,Physics & Astronomy,I4388891764,Raytheon (United States),US,1
 A5069440682,John Ketterson,Physics & Astronomy,I4210136598,Hypres (United States),US,8
@@ -585,10 +594,11 @@ A5087525597,Tim Kovachy,Physics & Astronomy,I4210164661,M Squared Lasers (United
 A5000202774,István Kovács,Physics & Astronomy,I4405259256,Pharmahungary Group (Hungary),HU,2
 A5000202774,István Kovács,Physics & Astronomy,I4210149358,Nokia (France),FR,2
 A5000202774,István Kovács,Physics & Astronomy,I4210090411,Google DeepMind (United Kingdom),GB,1
-A5000202774,István Kovács,Physics & Astronomy,I4210152373,MOL Group (Hungary),HU,1
 A5000202774,István Kovács,Physics & Astronomy,I183934855,Genentech,US,1
+A5000202774,István Kovács,Physics & Astronomy,I4210152373,MOL Group (Hungary),HU,1
 A5014861878,John Marko,Physics & Astronomy,I4210127065,Fidelity Systems (United States),US,1
 A5014861878,John Marko,Physics & Astronomy,I2799419483,Applied Minds (United States),US,1
+A5015178198,Giles Novak,Physics & Astronomy,I1311688040,Amazon (United States),US,1
 A5015178198,Giles Novak,Physics & Astronomy,I4210105893,Global Science & Technology (United States),US,1
 A5015178198,Giles Novak,Physics & Astronomy,I4210119777,Shinko Electric Industries (Japan),JP,1
 A5015178198,Giles Novak,Physics & Astronomy,I4210144891,Science Systems and Applications (United States),US,1
@@ -618,22 +628,17 @@ A5066316052,Pieter van Dokkum,Physics & Astronomy,I1306686416,RTX (United States
 A5066316052,Pieter van Dokkum,Physics & Astronomy,I2802845136,Specim (Finland),FI,1
 A5066316052,Pieter van Dokkum,Physics & Astronomy,I4388891764,Raytheon (United States),US,1
 A5100700438,Jason Wang,Physics & Astronomy,I1292974536,Ford Motor Company (United States),US,4
-A5100700438,Jason Wang,Physics & Astronomy,I1342911587,Oracle (United States),US,3
-A5100700438,Jason Wang,Physics & Astronomy,I1291425158,Google (United States),US,3
-A5100700438,Jason Wang,Physics & Astronomy,I1341412227,IBM (United States),US,2
-A5100700438,Jason Wang,Physics & Astronomy,I1324840837,Hewlett-Packard (United States),US,1
-A5100700438,Jason Wang,Physics & Astronomy,I1343180700,Intel (United States),US,1
+A5100700438,Jason Wang,Physics & Astronomy,I1291425158,Google (United States),US,2
 A5100700438,Jason Wang,Physics & Astronomy,I1311688040,Amazon (United States),US,1
+A5100700438,Jason Wang,Physics & Astronomy,I4210150719,eBay (United States),US,1
+A5100700438,Jason Wang,Physics & Astronomy,I923382979,ExxonMobil (United States),US,1
+A5100700438,Jason Wang,Physics & Astronomy,I72509657,Epic Systems (United States),US,1
+A5100700438,Jason Wang,Physics & Astronomy,I74760111,Texas Instruments (United States),US,1
 A5100700438,Jason Wang,Physics & Astronomy,I4210131673,Dassault Systèmes (United States),US,1
 A5100700438,Jason Wang,Physics & Astronomy,I180857899,Pfizer (United States),US,1
 A5100700438,Jason Wang,Physics & Astronomy,I2948539688,AbbVie (United States),US,1
 A5100700438,Jason Wang,Physics & Astronomy,I4210104693,STMicroelectronics (France),FR,1
-A5100700438,Jason Wang,Physics & Astronomy,I4210150719,eBay (United States),US,1
-A5100700438,Jason Wang,Physics & Astronomy,I923382979,ExxonMobil (United States),US,1
 A5100700438,Jason Wang,Physics & Astronomy,I24262253,Subaru (Japan),JP,1
-A5100700438,Jason Wang,Physics & Astronomy,I72509657,Epic Systems (United States),US,1
-A5100700438,Jason Wang,Physics & Astronomy,I74760111,Texas Instruments (United States),US,1
-A5100700438,Jason Wang,Physics & Astronomy,I4210140281,Galois (United States),US,1
 A5016344628,Farhad Zadeh,Physics & Astronomy,I1283103587,AT&T (United States),US,5
 A5016344628,Farhad Zadeh,Physics & Astronomy,I4210144891,Science Systems and Applications (United States),US,1
-A5016344628,Farhad Zadeh,Physics & Astronomy,I1283155146,Panasonic (Japan),JP,1
+A5016344628,Farhad Zadeh,Physics & Astronomy,I1283155146,Panasonic Holdings Corporation (Japan),JP,1

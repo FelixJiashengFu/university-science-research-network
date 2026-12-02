@@ -1,10 +1,13 @@
 openalex_id,name,dept,company_id,company,country,joint_works
 A5034967156,Todd Arbogast,Mathematics,I4210159324,National Security Technologies (United States),US,1
+A5034967156,Todd Arbogast,Mathematics,I4210153514,BP (United States),US,1
 A5052265146,Lewis Bowen,Mathematics,I4210126338,Software Competence Center Hagenberg (Austria),AT,1
 A5109921511,Bjorn Engquist,Mathematics,I4210118014,Chevron (United States),US,2
 A5109921511,Bjorn Engquist,Mathematics,I110537696,Petroleum Geo-Services (United Kingdom),GB,1
 A5109921511,Bjorn Engquist,Mathematics,I4405256118,Rockwell International (United States),US,1
 A5011641198,Ronny Hadani,Mathematics,I4401726847,Cohere (Canada),US,2
+A5011641198,Ronny Hadani,Mathematics,I4210094807,Adherent Technologies (United States),US,2
+A5011641198,Ronny Hadani,Mathematics,I863488634,Coherent (United States),US,2
 A5082259087,Arie Israel,Mathematics,I4405253225,Mitsubishi Electric Research Laboratories (United States),US,1
 A5035113400,Joseph Kileel,Mathematics,I1311688040,Amazon (United States),US,1
 A5112026688,Peter Mueller,Mathematics,I1283582996,Novartis (Switzerland),CH,2
@@ -21,13 +24,14 @@ A5090322626,Thibaud Taillefumier,Mathematics,I4210151585,Genomic Vision (France)
 A5108397658,Yen-Hsi Tsai,Mathematics,I4210101351,Level Set Systems (United States),US,5
 A5108397658,Yen-Hsi Tsai,Mathematics,I40713646,Goldman Sachs (United States),US,1
 A5108397658,Yen-Hsi Tsai,Mathematics,I1295339012,Boeing (United States),US,1
+A5108397658,Yen-Hsi Tsai,Mathematics,I1287521167,Lockheed Martin (United States),US,1
 A5108397658,Yen-Hsi Tsai,Mathematics,I4210163536,Z-Terra (United States),US,1
 A5040543665,Rachel Ward,Mathematics,I4210114444,Meta (United States),US,3
 A5040543665,Rachel Ward,Mathematics,I1290206253,Microsoft (United States),US,2
 A5040543665,Rachel Ward,Mathematics,I4210142583,Snap (United States),US,1
 A5040543665,Rachel Ward,Mathematics,I1291425158,Google (United States),US,1
 A5066116626,Thaleia Zariphopoulou,Mathematics,I4210125967,BNP Paribas (United Kingdom),GB,8
-A5066116626,Thaleia Zariphopoulou,Mathematics,I4401726965,Boston Consulting Group (United States),US,3
+A5066116626,Thaleia Zariphopoulou,Mathematics,I4401726965,Boston Consulting Group (United States),US,4
 A5066116626,Thaleia Zariphopoulou,Mathematics,I4210130944,HeartFlow (United States),US,1
 A5066116626,Thaleia Zariphopoulou,Mathematics,I40713646,Goldman Sachs (United States),US,1
 A5066116626,Thaleia Zariphopoulou,Mathematics,I29855585,Engie (United States),US,1
@@ -56,17 +60,18 @@ A5080915325,Alexander Demkov,Physics,I4405265374,"Starlite Co., Ltd. (Japan)",JP
 A5080915325,Alexander Demkov,Physics,I4210125237,Staib Instruments (United States),US,1
 A5080915325,Alexander Demkov,Physics,I4210146886,Power Integrations (United States),US,1
 A5080915325,Alexander Demkov,Physics,I4210139455,J.A. Woollam Company (United States),US,1
-A5037928713,Todd Ditmire,Physics,I63533367,General Atomics (United States),US,7
+A5037928713,Todd Ditmire,Physics,I63533367,General Atomics (United States),US,9
 A5037928713,Todd Ditmire,Physics,I4210113689,Energetics (United States),US,6
 A5037928713,Todd Ditmire,Physics,I4405260190,Extreme Light Infrastructure ERIC (Czech Republic),CZ,3
-A5037928713,Todd Ditmire,Physics,I4210157565,Stress Engineering Services (United States),US,2
+A5037928713,Todd Ditmire,Physics,I4210157565,Stress Engineering Services (United States),US,3
+A5037928713,Todd Ditmire,Physics,I4405262916,Focused Energy,US,2
 A5037928713,Todd Ditmire,Physics,I4210098132,Ekspla (Lithuania),LT,2
 A5037928713,Todd Ditmire,Physics,I1287521167,Lockheed Martin (United States),US,2
 A5037928713,Todd Ditmire,Physics,I4210139566,TRUMPF (Germany),DE,2
 A5037928713,Todd Ditmire,Physics,I4210157295,Innovative Scientific Solutions (United States),US,1
 A5037928713,Todd Ditmire,Physics,I4210135274,Lodestar Research Corporation (United States),US,1
 A5037928713,Todd Ditmire,Physics,I1299951241,Caterpillar (United States),US,1
-A5037928713,Todd Ditmire,Physics,I4405262916,Focused Energy,US,1
+A5037928713,Todd Ditmire,Physics,I4405287715,Mercer (United States),US,1
 A5037928713,Todd Ditmire,Physics,I4210159324,National Security Technologies (United States),US,1
 A5037928713,Todd Ditmire,Physics,I4210141647,Crytur (Czechia),CZ,1
 A5037928713,Todd Ditmire,Physics,I4210142095,Voss Scientific (United States),US,1
@@ -84,14 +89,15 @@ A5064579156,Michael Downer,Physics,I4210159980,Raytum Photonics (United States),
 A5064579156,Michael Downer,Physics,I4210114199,RadiaBeam Technologies (United States),US,1
 A5064579156,Michael Downer,Physics,I923382979,ExxonMobil (United States),US,1
 A5064579156,Michael Downer,Physics,I1333370159,Motorola (United States),US,1
-A5083192440,Richard Fitzpatrick,Physics,I63533367,General Atomics (United States),US,7
+A5083192440,Richard Fitzpatrick,Physics,I63533367,General Atomics (United States),US,8
+A5083192440,Richard Fitzpatrick,Physics,I4405262680,Commonwealth Fusion Systems (United States),US,2
 A5083192440,Richard Fitzpatrick,Physics,I1292974536,Ford Motor Company (United States),US,2
+A5083192440,Richard Fitzpatrick,Physics,I4210149447,D.V.Efremov Institute of Electrophysical Apparatus (Russia),RU,1
 A5083192440,Richard Fitzpatrick,Physics,I4210132977,Tibbar Plasma Technologies (United States),US,1
 A5083192440,Richard Fitzpatrick,Physics,I4210090550,Tokamak Energy (United Kingdom),GB,1
 A5083192440,Richard Fitzpatrick,Physics,I4210118278,CompX (United States),US,1
 A5083192440,Richard Fitzpatrick,Physics,I4210140095,Nova Photonics (United States),US,1
 A5083192440,Richard Fitzpatrick,Physics,I4210156081,Tech-X Corporation (United States),US,1
-A5083192440,Richard Fitzpatrick,Physics,I4405262680,Commonwealth Fusion Systems (United States),US,1
 A5083192440,Richard Fitzpatrick,Physics,I4405262951,Type One Energy,US,1
 A5083192440,Richard Fitzpatrick,Physics,I40713646,Goldman Sachs (United States),US,1
 A5083192440,Richard Fitzpatrick,Physics,I1330063522,Johnson & Johnson (United States),US,1
@@ -101,7 +107,7 @@ A5039320034,Katherine Freese,Physics,I4210143017,Sequenom (United States),US,2
 A5039320034,Katherine Freese,Physics,I4210092786,Applied Research Corporation (United States),US,1
 A5039320034,Katherine Freese,Physics,I4400009052,Thales Alenia Space (France),FR,1
 A5009886964,Nicholas Galitzki,Physics,I1343180700,Intel (United States),US,1
-A5105369063,Kenneth Gentle,Physics,I63533367,General Atomics (United States),US,23
+A5105369063,Kenneth Gentle,Physics,I63533367,General Atomics (United States),US,22
 A5105369063,Kenneth Gentle,Physics,I880747138,Science Applications International Corporation (United States),US,1
 A5105369063,Kenneth Gentle,Physics,I4405262680,Commonwealth Fusion Systems (United States),US,1
 A5105369063,Kenneth Gentle,Physics,I4210135274,Lodestar Research Corporation (United States),US,1
@@ -123,6 +129,7 @@ A5002562516,Nick Hunter-Jones,Physics,I4396570658,Quantinuum (United States),US,
 A5029987551,Matteo Ippoliti,Physics,I1291425158,Google (United States),US,1
 A5029987551,Matteo Ippoliti,Physics,I4210119158,IonQ (United States),US,1
 A5055781785,Andreas Karch,Physics,I1290206253,Microsoft (United States),US,1
+A5055781785,Andreas Karch,Physics,I4210090411,Google DeepMind (United Kingdom),GB,1
 A5026988080,Scott Kravitz,Physics,I1343180700,Intel (United States),US,2
 A5057049811,Pablo Laguna,Physics,I1305429384,JPMorgan Chase & Co (United States),US,2
 A5023788522,Keji Lai,Physics,I4387152956,Alcatel-Lucent (France),FR,1
@@ -139,6 +146,7 @@ A5022064172,Allan MacDonald,Physics,I138285227,Agilent Technologies (United Stat
 A5022064172,Allan MacDonald,Physics,I4387152414,Alcatel-Lucent (United States),US,1
 A5022064172,Allan MacDonald,Physics,I4210122849,Philips (Netherlands),NL,1
 A5022064172,Allan MacDonald,Physics,I131787340,Seagate (United States),US,1
+A5007275011,Michael Marder,Physics,I4210121859,Enthought (United States),US,1
 A5075554711,John Markert,Physics,I1283103587,AT&T (United States),US,2
 A5075554711,John Markert,Physics,I1316910977,DuPont (United States),US,2
 A5075554711,John Markert,Physics,I2251713219,NTT (Japan),JP,2
@@ -147,7 +155,7 @@ A5075554711,John Markert,Physics,I1343180700,Intel (United States),US,1
 A5075554711,John Markert,Physics,I118347220,NEC (Japan),JP,1
 A5075554711,John Markert,Physics,I74760111,Texas Instruments (United States),US,1
 A5075554711,John Markert,Physics,I4210154759,Xidex (United States),US,1
-A5023436116,Richard Matzner,Physics,I1305429384,JPMorgan Chase & Co (United States),US,3
+A5023436116,Richard Matzner,Physics,I1305429384,JPMorgan Chase & Co (United States),US,1
 A5073866517,Chih-Kang (Ken) Shih,Physics,I1341412227,IBM (United States),US,4
 A5073866517,Chih-Kang (Ken) Shih,Physics,I4210137977,Advanced Micro Devices (United States),US,3
 A5073866517,Chih-Kang (Ken) Shih,Physics,I4210120917,Taiwan Semiconductor Manufacturing Company (Taiwan),TW,3
@@ -165,6 +173,7 @@ A5016935465,Maxim Tsoi,Physics,I1341412227,IBM (United States),US,2
 A5016935465,Maxim Tsoi,Physics,I131787340,Seagate (United States),US,1
 A5050505193,Digvijay (Jay) Wadekar,Physics,I110675161,Infosys (India),IN,1
 A5050505193,Digvijay (Jay) Wadekar,Physics,I4210090411,Google DeepMind (United Kingdom),GB,1
+A5050505193,Digvijay (Jay) Wadekar,Physics,I4210153546,Flatiron Health (United States),US,1
 A5103490747,Zhen Yao,Physics,I74760111,Texas Instruments (United States),US,1
 A5103490747,Zhen Yao,Physics,I1341412227,IBM (United States),US,1
 A5066428999,Eric Anslyn,Chemistry,I1285764155,"Merck & Co., Inc., Rahway, NJ, USA (United States)",US,2
@@ -198,11 +207,11 @@ A5005044274,J. Thomas Brenna,Chemistry,I84776176,Shimadzu (Japan),JP,1
 A5005044274,J. Thomas Brenna,Chemistry,I153551853,UniCredit (Italy),IT,1
 A5052628663,Jennifer Brodbelt,Chemistry,I4210153897,Thermo Fisher Scientific (Germany),DE,8
 A5052628663,Jennifer Brodbelt,Chemistry,I193170854,Bruker (United States),US,3
+A5052628663,Jennifer Brodbelt,Chemistry,I1285764155,"Merck & Co., Inc., Rahway, NJ, USA (United States)",US,2
 A5052628663,Jennifer Brodbelt,Chemistry,I4210133143,Dow Chemical (United States),US,2
 A5052628663,Jennifer Brodbelt,Chemistry,I2948539688,AbbVie (United States),US,2
 A5052628663,Jennifer Brodbelt,Chemistry,I4210127121,Protein Metrics (United States),US,2
 A5052628663,Jennifer Brodbelt,Chemistry,I183934855,Genentech,US,2
-A5052628663,Jennifer Brodbelt,Chemistry,I1285764155,"Merck & Co., Inc., Rahway, NJ, USA (United States)",US,1
 A5052628663,Jennifer Brodbelt,Chemistry,I4210158204,Altria (United States),US,1
 A5052628663,Jennifer Brodbelt,Chemistry,I113979032,Twitter (United States),US,1
 A5052628663,Jennifer Brodbelt,Chemistry,I4210138933,Bruker (Germany),DE,1
@@ -216,7 +225,6 @@ A5052628663,Jennifer Brodbelt,Chemistry,I1320553840,Amgen (United States),US,1
 A5052628663,Jennifer Brodbelt,Chemistry,I1297540436,Biogen (United States),US,1
 A5052628663,Jennifer Brodbelt,Chemistry,I189090001,Novo Nordisk (Denmark),DK,1
 A5052628663,Jennifer Brodbelt,Chemistry,I4210129925,Spectroswiss (Switzerland),CH,1
-A5052628663,Jennifer Brodbelt,Chemistry,I4387155611,AbbVie (Japan),JP,1
 A5027832603,Cassandra Callmann,Chemistry,I4210154457,Elevance Renewable Sciences (United States),US,1
 A5047709105,Kurtis Carsch,Chemistry,I257179599,Baker Hughes (United States),US,1
 A5047709105,Kurtis Carsch,Chemistry,I1285764155,"Merck & Co., Inc., Rahway, NJ, USA (United States)",US,1
@@ -247,12 +255,13 @@ A5001186757,Brent Iverson,Chemistry,I63533367,General Atomics (United States),US
 A5042928999,Michael Krische,Chemistry,I183934855,Genentech,US,12
 A5042928999,Michael Krische,Chemistry,I168537998,Eli Lilly (United States),US,2
 A5042928999,Michael Krische,Chemistry,I4210095227,Eli Lilly (United Kingdom),GB,2
+A5042928999,Michael Krische,Chemistry,I5626980,Enamine (Ukraine),UA,1
 A5042928999,Michael Krische,Chemistry,I1285764155,"Merck & Co., Inc., Rahway, NJ, USA (United States)",US,1
 A5042928999,Michael Krische,Chemistry,I4396570585,Leidos Biomedical Research Inc. (United States),US,1
 A5109124142,David Laude,Chemistry,I2800035258,Ionis Pharmaceuticals (United States),US,2
+A5109124142,David Laude,Chemistry,I1333370159,Motorola (United States),US,1
 A5109124142,David Laude,Chemistry,I24101674,ConocoPhillips (United States),US,1
 A5109124142,David Laude,Chemistry,I2801043613,Firmenich (Switzerland),CH,1
-A5109124142,David Laude,Chemistry,I1333370159,Motorola (United States),US,1
 A5084628633,Hung-Wen (Ben) Liu,Chemistry,I4210161268,MicroSurfaces (United States),US,2
 A5084628633,Hung-Wen (Ben) Liu,Chemistry,I4210093679,Amyris (United States),US,2
 A5084628633,Hung-Wen (Ben) Liu,Chemistry,I4210133143,Dow Chemical (United States),US,2
@@ -271,7 +280,6 @@ A5100661754,Yi Lu,Chemistry,I4210132618,Loxo Oncology at Lilly (United States),U
 A5058605984,Dmitrii Makarov,Chemistry,I189090001,Novo Nordisk (Denmark),DK,1
 A5058605984,Dmitrii Makarov,Chemistry,I4387152321,Ichor Life Sciences (United States),US,1
 A5055989647,Stephen Martin,Chemistry,I4210088555,Abbott (United States),US,2
-A5055989647,Stephen Martin,Chemistry,I4210104626,Daiichi-Sankyo (Japan),JP,1
 A5055989647,Stephen Martin,Chemistry,I1330995197,Boehringer Ingelheim (Germany),DE,1
 A5055989647,Stephen Martin,Chemistry,I4210138665,Boehringer Ingelheim (Canada),CA,1
 A5055989647,Stephen Martin,Chemistry,I4210114143,GlaxoSmithKline (United States),US,1
@@ -290,23 +298,24 @@ A5086540870,Sean Roberts,Chemistry,I4210158237,UES (United States),US,2
 A5086540870,Sean Roberts,Chemistry,I4210108613,Azimuth (United States),US,1
 A5017929585,Michael Rose,Chemistry,I118019719,F. Hoffmann-La Roche AG,CH,1
 A5017929585,Michael Rose,Chemistry,I4405267435,"Elan Pharmaceuticals, Inc. (Ireland)",IE,1
+A5017929585,Michael Rose,Chemistry,I4210127762,Coventry (United Kingdom),GB,1
 A5017929585,Michael Rose,Chemistry,I4405261461,Toyota Motor North America Research & Development (United States),US,1
-A5047510494,Devleena Samanta,Chemistry,I4210114143,GlaxoSmithKline (United States),US,8
-A5047510494,Devleena Samanta,Chemistry,I188950975,GlaxoSmithKline (United Kingdom),GB,1
+A5017929585,Michael Rose,Chemistry,I4405292208,Fortescue (Australia),AU,1
+A5047510494,Devleena Samanta,Chemistry,I4210114143,GlaxoSmithKline (United States),US,9
 A5047510494,Devleena Samanta,Chemistry,I4405261461,Toyota Motor North America Research & Development (United States),US,1
-A5000215293,Jonathan Sessler,Chemistry,I4210133061,Pharmacyclics (United States),US,41
+A5000215293,Jonathan Sessler,Chemistry,I4210133061,Pharmacyclics (United States),US,39
 A5000215293,Jonathan Sessler,Chemistry,I4210147582,Lumiphore (United States),US,5
+A5000215293,Jonathan Sessler,Chemistry,I4405289127,Philip Morris USA (United States),US,2
 A5000215293,Jonathan Sessler,Chemistry,I100162341,Luminex (United States),US,2
 A5000215293,Jonathan Sessler,Chemistry,I3018075036,Sanofi (France),FR,2
-A5000215293,Jonathan Sessler,Chemistry,I1290683524,Kraft Heinz (United States),US,1
-A5000215293,Jonathan Sessler,Chemistry,I4210126912,Albemarle (Belgium),BE,1
 A5000215293,Jonathan Sessler,Chemistry,I4210159451,Kodak (United States),US,1
+A5000215293,Jonathan Sessler,Chemistry,I4210097009,PicoCal (United States),US,1
 A5000215293,Jonathan Sessler,Chemistry,I4210140496,Intezyne (United States),US,1
 A5000215293,Jonathan Sessler,Chemistry,I106994412,Sinopec (China),CN,1
+A5000215293,Jonathan Sessler,Chemistry,I1290683524,Kraft Heinz (United States),US,1
 A5000215293,Jonathan Sessler,Chemistry,I4210111733,Henkel (United States),US,1
+A5000215293,Jonathan Sessler,Chemistry,I4210126912,Albemarle (Belgium),BE,1
 A5000215293,Jonathan Sessler,Chemistry,I4210133143,Dow Chemical (United States),US,1
-A5000215293,Jonathan Sessler,Chemistry,I4210158204,Altria (United States),US,1
-A5000215293,Jonathan Sessler,Chemistry,I4210097009,PicoCal (United States),US,1
 A5065207206,Jason Shear,Chemistry,I4210149326,Creative Scientist (United States),US,1
 A5065207206,Jason Shear,Chemistry,I4210137549,Halliburton (United States),US,1
 A5036725653,Devarajan Thirumalai,Chemistry,I4210128600,Partek (United States),US,1

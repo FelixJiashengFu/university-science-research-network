@@ -8,13 +8,11 @@ A5136191573,Jacob Terence Blaskovits,Chemistry,I164928964,"Merck KGaA, Darmstadt
 A5136191573,Jacob Terence Blaskovits,Chemistry,I4210086951,Merck Serono Ltd. (United Kingdom),GB,1
 A5136191573,Jacob Terence Blaskovits,Chemistry,I4210166139,Chilworth Technology (United Kingdom),GB,1
 A5136191573,Jacob Terence Blaskovits,Chemistry,I2801631255,ALBA Synchrotron (Spain),ES,1
-A5002741412,Alexander Brown,Chemistry,I1330063522,Johnson & Johnson (United States),US,1
 A5002741412,Alexander Brown,Chemistry,I1320553840,Amgen (United States),US,1
 A5058045281,Christopher W. Cairo,Chemistry,I138285227,Agilent Technologies (United States),US,1
 A5058045281,Christopher W. Cairo,Chemistry,I4210138933,Bruker (Germany),DE,1
 A5058045281,Christopher W. Cairo,Chemistry,I4210142480,Thermo Fisher Scientific (United States),US,1
 A5058045281,Christopher W. Cairo,Chemistry,I4210165063,Allele Biotechnology (United States),US,1
-A5013699172,Derrick L. J. Clive,Chemistry,I4210143795,AstraZeneca (Sweden),SE,1
 A5055601989,Ratmir Derda,Chemistry,I4405279837,Ferring Research Institute (United States),US,4
 A5055601989,Ratmir Derda,Chemistry,I115020962,New England Biolabs (United States),US,2
 A5055601989,Ratmir Derda,Chemistry,I5626980,Enamine (Ukraine),UA,2
@@ -53,6 +51,7 @@ A5100420700,Liang Li,Chemistry,I3019562804,BASF (United States),US,2
 A5100420700,Liang Li,Chemistry,I4210091812,Bristol-Myers Squibb (United States),US,2
 A5100420700,Liang Li,Chemistry,I4210114143,GlaxoSmithKline (United States),US,2
 A5100420700,Liang Li,Chemistry,I1324840837,Hewlett-Packard (United States),US,2
+A5100420700,Liang Li,Chemistry,I4405289773,DynaLIFE Dx (Canada),CA,1
 A5100420700,Liang Li,Chemistry,I1320553840,Amgen (United States),US,1
 A5100420700,Liang Li,Chemistry,I4210123539,Capricor Therapeutics (United States),US,1
 A5100420700,Liang Li,Chemistry,I83308685,Canadian Light Source (Canada),CA,1
@@ -68,12 +67,12 @@ A5100420700,Liang Li,Chemistry,I4210113369,Microsoft Research Asia (China),CN,1
 A5100420700,Liang Li,Chemistry,I4405270328,Ant Group (China),CN,1
 A5062660227,Rylan Lundgren,Chemistry,I4210138838,Sanofi (Germany),DE,3
 A5062660227,Rylan Lundgren,Chemistry,I4210107087,BASF (Germany),DE,3
-A5062660227,Rylan Lundgren,Chemistry,I1330063522,Johnson & Johnson (United States),US,1
 A5062660227,Rylan Lundgren,Chemistry,I4210099042,Johnson Matthey (United Kingdom),GB,1
 A5062660227,Rylan Lundgren,Chemistry,I4210103317,Johnson Matthey (United States),US,1
 A5087354201,Matthew Macauley,Chemistry,I137982388,Janssen (Belgium),BE,1
 A5087354201,Matthew Macauley,Chemistry,I4405279837,Ferring Research Institute (United States),US,1
 A5087354201,Matthew Macauley,Chemistry,I4210160936,Giotto Biotech (Italy),IT,1
+A5087354201,Matthew Macauley,Chemistry,I4405288677,ExCellThera (Canada),CA,1
 A5087354201,Matthew Macauley,Chemistry,I4210144192,Lectenz Bio (United States),US,1
 A5087354201,Matthew Macauley,Chemistry,I4405282460,Janssen Research & Development (United States),US,1
 A5088789618,Lara Mahal,Chemistry,I115020962,New England Biolabs (United States),US,2
@@ -98,9 +97,11 @@ A5018432146,Vladimir K. Michaelis,Chemistry,I61970326,Vertex Pharmaceuticals (Un
 A5018432146,Vladimir K. Michaelis,Chemistry,I4210162825,Bruker (Canada),CA,1
 A5018432146,Vladimir K. Michaelis,Chemistry,I4210160936,Giotto Biotech (Italy),IT,1
 A5018432146,Vladimir K. Michaelis,Chemistry,I4210144220,Covaris (United States),US,1
+A5018432146,Vladimir K. Michaelis,Chemistry,I4405290031,Northwest Mettech (Canada),CA,1
 A5018432146,Vladimir K. Michaelis,Chemistry,I4210165226,Thermo Fisher Scientific (China),CN,1
 A5018432146,Vladimir K. Michaelis,Chemistry,I923382979,ExxonMobil (United States),US,1
 A5013933568,Lingzi Sang,Chemistry,I83308685,Canadian Light Source (Canada),CA,5
+A5013933568,Lingzi Sang,Chemistry,I4405289761,Fenix Advanced Materials (Canada),CA,3
 A5008685134,Jeffrey M. Stryker,Chemistry,I4210087728,Idemitsu Kosan (Japan),JP,2
 A5049602108,Rik Tykwinski,Chemistry,I4210104675,Rigaku (United Kingdom),GB,3
 A5049602108,Rik Tykwinski,Chemistry,I4210087728,Idemitsu Kosan (Japan),JP,2
@@ -110,11 +111,13 @@ A5007325812,John C. Vederas,Chemistry,I4387153735,Kosan Biosciences (United Stat
 A5007325812,John C. Vederas,Chemistry,I4405279837,Ferring Research Institute (United States),US,2
 A5007325812,John C. Vederas,Chemistry,I4210101963,CanBiocin (Canada),CA,2
 A5007325812,John C. Vederas,Chemistry,I2801306696,Österreichischer Rundfunk,AT,1
+A5007325812,John C. Vederas,Chemistry,I4405287852,Anatis Bioprotection (Canada),CA,1
 A5007325812,John C. Vederas,Chemistry,I4210151112,Sequoia (United States),US,1
 A5007325812,John C. Vederas,Chemistry,I2799321762,WuXi AppTec (China),CN,1
 A5007325812,John C. Vederas,Chemistry,I4210093679,Amyris (United States),US,1
 A5007325812,John C. Vederas,Chemistry,I4210117619,Novartis (United States),US,1
 A5007325812,John C. Vederas,Chemistry,I74680897,Procter & Gamble (United States),US,1
+A5007325812,John C. Vederas,Chemistry,I4405292744,Prairie Plant Systems (Canada),CA,1
 A5031739512,Jonathan G. C. Veinot,Chemistry,I1287240670,Fera Science (United Kingdom),GB,3
 A5031739512,Jonathan G. C. Veinot,Chemistry,I4210107177,Wacker Group (Germany),DE,1
 A5031739512,Jonathan G. C. Veinot,Chemistry,I4387152956,Alcatel-Lucent (France),FR,1
@@ -168,7 +171,9 @@ A5040554923,Michael Kouritzin,Mathematics,I4388891857,Lockheed (United States),U
 A5040554923,Michael Kouritzin,Mathematics,I183804699,Lockheed Martin (Canada),CA,1
 A5073546026,Abigail Azari,Physics,I4210138427,Computational Physics (United States),US,2
 A5047445142,Daniel Charlebois,Physics,I1333370159,Motorola (United States),US,2
-A5066144523,Mark Freeman,Physics,I1341412227,IBM (United States),US,7
+A5047445142,Daniel Charlebois,Physics,I4210116328,Precision for Medicine (United States),US,1
+A5064056778,John P. Davis,Physics,I4405290705,Quantum Silicon Inc. (Canada),CA,1
+A5066144523,Mark Freeman,Physics,I1341412227,IBM (United States),US,6
 A5066144523,Mark Freeman,Physics,I4210161073,Norcada (Canada),CA,2
 A5066144523,Mark Freeman,Physics,I1287521167,Lockheed Martin (United States),US,1
 A5066144523,Mark Freeman,Physics,I4210093353,Applied Nanotools (Canada),CA,1
@@ -185,6 +190,7 @@ A5006090411,Craig Heinke,Physics,I4210158396,Advanced Fuel Research (United Stat
 A5006090411,Craig Heinke,Physics,I82514191,Honeywell (United States),US,1
 A5006090411,Craig Heinke,Physics,I4210127542,IM Systems (United States),US,1
 A5006090411,Craig Heinke,Physics,I4210157774,Dana (Canada),CA,1
+A5085319167,Carsten Krauss,Physics,I4405291259,Bubble Technology Industries (Canada),CA,9
 A5085319167,Carsten Krauss,Physics,I69816183,Atomic Energy (Canada),CA,2
 A5085319167,Carsten Krauss,Physics,I4210118992,Aecom (Canada),CA,1
 A5089213434,Vadim Kravchinsky,Physics,I911422844,Shell (Canada),CA,1
@@ -198,6 +204,7 @@ A5052069738,Ian Mann,Physics,I4388891857,Lockheed (United States),US,2
 A5052069738,Ian Mann,Physics,I4210108214,DH Consultancy BVBA (Belgium),BE,1
 A5052069738,Ian Mann,Physics,I4210159872,Predictive Science (United States),US,1
 A5052069738,Ian Mann,Physics,I247776828,Canadian Natural Resources,CA,1
+A5052069738,Ian Mann,Physics,I4405289610,ATCO Electric (Canada),CA,1
 A5052069738,Ian Mann,Physics,I923094244,Syncrude (Canada),CA,1
 A5052069738,Ian Mann,Physics,I4210153099,Energie NB Power (Canada),CA,1
 A5052069738,Ian Mann,Physics,I4210153331,Transpower (New Zealand),NZ,1
@@ -205,7 +212,7 @@ A5052069738,Ian Mann,Physics,I4210093837,Fugro (United States),US,1
 A5052069738,Ian Mann,Physics,I4210108479,Space Hellas (Greece),GR,1
 A5052069738,Ian Mann,Physics,I4210165854,Adnet Systems (United States),US,1
 A5052069738,Ian Mann,Physics,I4210114889,BluGlass (Australia),AU,1
-A5087565924,Frank Marsiglio,Physics,I69816183,Atomic Energy (Canada),CA,27
+A5087565924,Frank Marsiglio,Physics,I69816183,Atomic Energy (Canada),CA,28
 A5087565924,Frank Marsiglio,Physics,I1283103587,AT&T (United States),US,1
 A5087565924,Frank Marsiglio,Physics,I137381566,Charles River Laboratories (Netherlands),NL,1
 A5087565924,Frank Marsiglio,Physics,I4210094381,Charles River Laboratories (United Kingdom),GB,1
@@ -214,6 +221,7 @@ A5075675477,Al Meldrum,Physics,I129923673,JEOL (Japan),JP,1
 A5075675477,Al Meldrum,Physics,I70745867,KLA (United States),US,1
 A5108166815,Sharon Morsink,Physics,I82514191,Honeywell (United States),US,1
 A5023358605,Alexander Penin,Physics,I197507943,Sumitomo Heavy Industries (Japan),JP,2
+A5076172916,Marie-Cécile Piro,Physics,I4405291259,Bubble Technology Industries (Canada),CA,3
 A5076172916,Marie-Cécile Piro,Physics,I69816183,Atomic Energy (Canada),CA,1
 A5012364456,Dmitri Pogosyan,Physics,I4210091714,Sierra Lobo (United States),US,1
 A5038644188,David Potter,Physics,I4210164678,Shell (United Kingdom),GB,2
@@ -239,6 +247,7 @@ A5007988581,Mauricio Sacchi,Physics,I4210090857,Schlumberger (United States),US,
 A5007988581,Mauricio Sacchi,Physics,I4405281964,PetroChina Xinjiang Oilfield Company (China),CN,2
 A5007988581,Mauricio Sacchi,Physics,I4210118014,Chevron (United States),US,1
 A5007988581,Mauricio Sacchi,Physics,I104482861,Ecopetrol (Colombia),CO,1
+A5007988581,Mauricio Sacchi,Physics,I4405291697,Geo-X Systems (Canada),CA,1
 A5007988581,Mauricio Sacchi,Physics,I925087292,Encana (Canada),CA,1
 A5007988581,Mauricio Sacchi,Physics,I32393484,Petrobras (Brazil),BR,1
 A5007988581,Mauricio Sacchi,Physics,I62856769,Saudi Aramco (United States),US,1
@@ -272,7 +281,6 @@ A5041037973,Martyn Unsworth,Physics,I4405273108,AltaLink (Canada),CA,3
 A5041037973,Martyn Unsworth,Physics,I4210109137,"Tianjin Geothermal Exploration, Development and Design Institute (China)",CN,2
 A5041037973,Martyn Unsworth,Physics,I126467225,National Iranian Oil Company (Iran),IR,1
 A5041037973,Martyn Unsworth,Physics,I923382979,ExxonMobil (United States),US,1
-A5041037973,Martyn Unsworth,Physics,I2802388269,Electronic Arts (Canada),CA,1
 A5063768705,Mirko van der Baan,Physics,I7923278,Shell (Netherlands),NL,4
 A5063768705,Mirko van der Baan,Physics,I110537696,Petroleum Geo-Services (United Kingdom),GB,3
 A5063768705,Mirko van der Baan,Physics,I112048516,BG Group (United Kingdom),GB,3
@@ -287,10 +295,12 @@ A5063768705,Mirko van der Baan,Physics,I4210114674,ConocoPhillips (Canada),CA,1
 A5063768705,Mirko van der Baan,Physics,I103084370,Total (France),FR,1
 A5063768705,Mirko van der Baan,Physics,I911422844,Shell (Canada),CA,1
 A5063768705,Mirko van der Baan,Physics,I4210108136,Petroleum Geo-Services (Norway),NO,1
+A5043396515,Robert Wolkow,Physics,I4405290705,Quantum Silicon Inc. (Canada),CA,28
 A5043396515,Robert Wolkow,Physics,I1341412227,IBM (United States),US,5
 A5043396515,Robert Wolkow,Physics,I65143321,Hitachi (Japan),JP,4
 A5043396515,Robert Wolkow,Physics,I1283103587,AT&T (United States),US,3
 A5043396515,Robert Wolkow,Physics,I4210126338,Software Competence Center Hagenberg (Austria),AT,1
 A5043396515,Robert Wolkow,Physics,I4210114261,Zyvex (United States),US,1
+A5043396515,Robert Wolkow,Physics,I4405291329,Silicon Quantum Computing (Australia),AU,1
 A5043396515,Robert Wolkow,Physics,I4210141576,Canadian Bank Note Company (Canada),CA,1
-A5043396515,Robert Wolkow,Physics,I4210150617,Hitachi (Canada),CA,1
+A5043396515,Robert Wolkow,Physics,I4405293132,Hitachi High-Tech Canada (Canada),CA,1
