@@ -24,6 +24,13 @@
 .atlas button { background:transparent; border:0; padding:0; }
 .atlas button:disabled { opacity:.46; cursor:default; }
 .atlas a { color:var(--fir); }
+/* Citations stay identifiable next to the directory ID in either colour scheme. */
+.atlas a.out, .atlas .method-grid a, .atlas .pub-bottom a {
+  text-decoration-line:underline;
+  text-decoration-thickness:1px;
+  text-underline-offset:.2em;
+}
+.atlas a.out:hover { text-decoration-thickness:2px; }
 .atlas :is(button,a,select,input):focus-visible { outline:3px solid var(--a-es); outline-offset:3px; }
 .atlas :is(section,[id]) { scroll-margin-top:86px; }
 .atlas h1,.atlas h2,.atlas h3 { letter-spacing:0; text-wrap:balance; }

@@ -70,6 +70,9 @@ async def check_one(context, root, s, idx, all_views):
         else:
             assert await page.locator(".source-intro").count(), "no coverage note"
         assert await page.locator("#sources a").count(), "no source"
+        plain_links = await page.locator("#sources a.out").evaluate_all(
+            "links => links.filter(el => !getComputedStyle(el).textDecorationLine.includes('underline')).length")
+        assert not plain_links, "inline source links must be distinguished without relying on colour"
         overflow = await page.evaluate("document.documentElement.scrollWidth - innerWidth")
         if overflow > 1:
             errors.append(f"overflow={overflow} at {width}")
