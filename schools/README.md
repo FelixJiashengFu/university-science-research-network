@@ -1,6 +1,14 @@
-# 20 所大学的数理化研究网络
+# 大学数理化研究网络
 
-`schools/index.html` is the hub. UofT (`uoft/`) and Stanford (`stanford/`) use department rosters. The other 18 schools live in `schools/<slug>/` and are built by one generic pipeline in `schools/pipeline/`:
+[全部院校](https://felixjiashengfu.github.io/university-science-research-network/schools/) · [加拿大分省索引](../canada/INDEX.md) · [加拿大数据来源与方法](../canada/README.md)
+
+共享导航含 165 所大学及相关学院。33 个原有校级网络保留各自网址，新增的 132 个加拿大条目使用 `canada/<slug>/`。七所原有加拿大大学可在校卡上切换到全国统一口径。院校选择器支持校名、简称、城市和部分旧名检索。
+
+The Canadian chapter builds from a dated, offline evidence snapshot in [canada/](../canada/). The main site assembly derives the published school counts from the current graphs. Legacy author work counts can include a coauthored paper more than once.
+
+## Original shared pipeline
+
+The 18 original schools in `schools/<slug>/` use `schools/pipeline/`. Other legacy networks such as UofT and Stanford have independent scripts at the repository root.
 
 ```bash
 export OPENALEX_API_KEY=...            # never commit it

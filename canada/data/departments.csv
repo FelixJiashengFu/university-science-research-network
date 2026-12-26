@@ -1,0 +1,227 @@
+slug,source,profiles,fields,origin
+acadia,https://chemistry.acadiau.ca/faculty-staff.html,10,16,public faculty list or institutional profile
+acadia,https://math.acadiau.ca/faculty.html,16,26,public faculty list or institutional profile
+acadia,https://physics.acadiau.ca/people.html,5,31,public faculty list or institutional profile
+athabasca,https://www.athabascau.ca/science-and-technology/our-people/index.html,5,16|26|31,public faculty list or institutional profile
+augs,https://www.usainteanne.ca/contact/departement-des-sciences,2,16|26|31,public faculty list or institutional profile
+bishops,https://www.ubishops.ca/academics/faculties-and-schools/faculty-of-natural-sciences-and-mathematics/chemistry/faculty-contact/,2,16,public faculty list or institutional profile
+bishops,https://www.ubishops.ca/academics/faculties-and-schools/faculty-of-natural-sciences-and-mathematics/mathematics/faculty-contact/,7,26,public faculty list or institutional profile
+bishops,https://www.ubishops.ca/academics/faculties-and-schools/faculty-of-natural-sciences-and-mathematics/physics-astronomy/faculty-contact/,5,31,public faculty list or institutional profile
+brandon,https://www.brandonu.ca/chemistry/faculty-staff/,6,16,public faculty list or institutional profile
+brandon,https://www.brandonu.ca/math-compsci/faculty-staff/,7,26|31,public faculty list or institutional profile
+brandon,https://www.brandonu.ca/physics/faculty-staff/,6,31,public faculty list or institutional profile
+brock,https://brocku.ca/mathematics-science/chemistry/directory/,13,16|31,public faculty list or institutional profile
+brock,https://brocku.ca/mathematics-science/mathematics/directory/,13,26,public faculty list or institutional profile
+brock,https://physics.brocku.ca/People/Faculty/,11,31,public faculty list or institutional profile
+burman,https://burmanu.ca/directory/department,2,16|31,public faculty list or institutional profile
+capilano,https://www.capilanou.ca/about-capu/connect-with-capu/contact-us/campus-directory/index.php?org=CHEM,4,16|26,public faculty list or institutional profile
+capilano,https://www.capilanou.ca/about-capu/connect-with-capu/contact-us/campus-directory/index.php?org=MATHS,13,16|26,public faculty list or institutional profile
+carleton,https://carleton.ca/chemistry/staff-and-faculty-listing/,20,16,public faculty list or institutional profile
+carleton,https://carleton.ca/math/faculty_staff/faculty-members/,43,26,public faculty list or institutional profile
+carleton,https://physics.carleton.ca/people/faculty-members,19,31,public faculty list or institutional profile
+cbu,https://www.cbu.ca/academics/programs/chemistry/,11,16,public faculty list or institutional profile
+cbu,https://www.cbu.ca/academics/programs/mathematics/,5,26|31,public faculty list or institutional profile
+cmu,https://www.cmu.ca/about/faculty,3,16|26|31,public faculty list or institutional profile
+concordia,https://www.concordia.ca/artsci/chemistry-biochemistry/about/faculty.html,23,16|31,public faculty list or institutional profile
+concordia,https://www.concordia.ca/artsci/math-stats/about/faculty.html,34,26|31,public faculty list or institutional profile
+concordia,https://www.concordia.ca/artsci/physics/about/faculty.html,20,16|31,public faculty list or institutional profile
+crandall,https://www.crandallu.ca/program/science/program-faculty-bsc/,1,16,public faculty list or institutional profile
+cue,https://concordia.ab.ca/science/departments/environmental-physical-sciences/faculty-staff/,6,16|31,public faculty list or institutional profile
+cue,https://concordia.ab.ca/science/departments/mathematics-information-technology/faculty-and-staff/,5,26,public faculty list or institutional profile
+dal,https://www.dal.ca/faculty/science/chemistry/faculty-staff/our-faculty.html,24,16,public faculty list or institutional profile
+dal,https://www.dal.ca/faculty/science/math-stats/faculty-staff/our-faculty.html,29,26|31,public faculty list or institutional profile
+dal,https://www.dal.ca/faculty/science/physics/faculty-staff/Full_Faculty.html,26,16|31,public faculty list or institutional profile
+fnuniv,https://www.fnuniv.ca/academic/faculty/,2,26|31,public faculty list or institutional profile
+fnuniv,https://www.fnuniv.ca/academic/faculty/dr-vincent-e-ziffle/,1,16,public faculty list or institutional profile
+guelph,https://www.uoguelph.ca/chemistry/people,20,16,public faculty list or institutional profile
+guelph,https://www.uoguelph.ca/mathstat/people,24,26,public faculty list or institutional profile
+guelph,https://www.uoguelph.ca/physics/people,19,16|31,public faculty list or institutional profile
+hec,https://www.hec.ca/departements/sciences-decision/corps-professoral,7,26,public faculty list or institutional profile
+hec,https://www.hec.ca/departements/sciences-decision/corps-professoral?page=1,8,26|31,public faculty list or institutional profile
+hec,https://www.hec.ca/departements/sciences-decision/corps-professoral?page=2,1,26,public faculty list or institutional profile
+inrs,https://inrs.ca/la-recherche/professeurs/emile-carbone/,1,16|31,public faculty list or institutional profile
+inrs,https://inrs.ca/la-recherche/professeurs/francois-vidal/,1,31,public faculty list or institutional profile
+kingsu,https://www.kingsu.ca/programs/bachelor/chemistry/faculty,4,16,public faculty list or institutional profile
+kingsu,https://www.kingsu.ca/programs/bachelor/mathematics/faculty,2,26,public faculty list or institutional profile
+kpu,https://www.kpu.ca/science/chemistry/faculty,8,16,public faculty list or institutional profile
+kpu,https://www.kpu.ca/science/mathematics/faculty,14,26,public faculty list or institutional profile
+kpu,https://www.kpu.ca/science/physics/faculty,1,31,public faculty list or institutional profile
+lakehead,https://www.lakeheadu.ca/programs/departments/chemistry/people,12,16|31,public faculty list or institutional profile
+lakehead,https://www.lakeheadu.ca/programs/departments/math/faculty-staff,12,26,public faculty list or institutional profile
+lakehead,https://www.lakeheadu.ca/programs/departments/physics/people,8,16|31,public faculty list or institutional profile
+laurentian,https://laurentian.ca/academics/faculty-directory?page=17,11,16|26|31,public faculty list or institutional profile
+laurier,https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-and-staff.html,50,16|26|31,public faculty list or institutional profile
+luther,https://www.luthercollege.edu/university/learn/meet-our-faculty,2,26,public faculty list or institutional profile
+macewan,https://www.macewan.ca/academics/academic-departments/mathematics-statistics/our-people/,20,26,public faculty list or institutional profile
+macewan,https://www.macewan.ca/academics/academic-departments/physical-sciences/our-people/chemistry/,15,16|31,public faculty list or institutional profile
+macewan,https://www.macewan.ca/academics/academic-departments/physical-sciences/our-people/physics/,5,16|31,public faculty list or institutional profile
+mcgill,https://www.mcgill.ca/chemistry/faculty,36,16,existing directory
+mcgill,https://www.mcgill.ca/mathstat/people/faculty,49,26,existing directory
+mcgill,https://www.physics.mcgill.ca/people/faculty-a.html,38,16|31,existing directory
+mcmaster,https://chemistry.mcmaster.ca/people/full-time-faculty/,29,16,existing directory
+mcmaster,https://math.mcmaster.ca/people/faculty/,34,26|31,existing directory
+mcmaster,https://physics.mcmaster.ca/people/current-faculty/,29,16|31,existing directory
+moncton,https://www.umoncton.ca/prof/D%C3%A9partement-de-chimie-et-biochimie,13,16,public faculty list or institutional profile
+moncton,https://www.umoncton.ca/prof/D%C3%A9partement-de-physique-et-d%27astronomie,7,26|31,public faculty list or institutional profile
+moncton,https://www.umoncton.ca/prof/d%C3%A9partement-de-math%C3%A9matiques-et-de-statistique,9,26,public faculty list or institutional profile
+mru,https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/ScienceTechnology/Departments/ChemistryPhysics/Faculty/index.htm,2,16,public faculty list or institutional profile
+mru,https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/ScienceTechnology/Departments/MathematicsComputing/Faculty/index.htm,6,26|31,public faculty list or institutional profile
+msvu,https://www.msvu.ca/academics/bachelor-of-science-bsc/chemistry/meet-our-faculty/,5,16,public faculty list or institutional profile
+msvu,https://www.msvu.ca/academics/bachelor-of-science-bsc/mathematics/meet-our-faculty/,6,26,public faculty list or institutional profile
+mta,https://mta.ca/current-students/department-chemistry-and-biochemistry/chemistry-and-biochemistry-faculty-and-staff,17,16,public faculty list or institutional profile
+mta,https://mta.ca/current-students/department-mathematics-and-computer-science/mathematics-and-computer-science,5,26|31,public faculty list or institutional profile
+mta,https://mta.ca/current-students/department-physics/physics-faculty-and-staff,7,31,public faculty list or institutional profile
+mun,https://mun.ca/chem/our-people/faculty-profiles/,19,16,public faculty list or institutional profile
+mun,https://mun.ca/math/our-people/faculty/,34,26|31,public faculty list or institutional profile
+mun,https://www.mun.ca/grenfellcampus/programs--schools/school-of-science-and-the-environment/programs/mathematics/faculty--staff/,8,26,public faculty list or institutional profile
+mun,https://www.mun.ca/grenfellcampus/programs--schools/school-of-science-and-the-environment/programs/physics/faculty--staff/,3,31,public faculty list or institutional profile
+mun,https://www.mun.ca/physics/our-people/faculty/,15,31,public faculty list or institutional profile
+ontariotech,https://science.ontariotechu.ca/people/faculty-and-staff/2-chemistry.php,9,16,public faculty list or institutional profile
+ontariotech,https://science.ontariotechu.ca/people/faculty-and-staff/5-math.php,9,26,public faculty list or institutional profile
+ontariotech,https://science.ontariotechu.ca/people/faculty-and-staff/6-physics.php,7,16|31,public faculty list or institutional profile
+polytechnique,https://www.polymtl.ca/magi/coordonn%C3%A9es-et-bottins/professeurschercheurs,26,16|26|31,public faculty list or institutional profile
+polytechnique,https://www.polymtl.ca/phys/coordonn%C3%A9es-et-bottins/bottin-du-personnel,23,16|31,public faculty list or institutional profile
+queens,https://www.chem.queensu.ca/Faculty,9,16|31,public faculty list or institutional profile
+queens,https://www.chem.queensu.ca/Faculty?page=1,10,16|31,public faculty list or institutional profile
+queens,https://www.chem.queensu.ca/Faculty?page=2,5,16,public faculty list or institutional profile
+queens,https://www.queensu.ca/mathstat/people/faculty,28,26,public faculty list or institutional profile
+queens,https://www.queensu.ca/physics/people/people-directory,6,31,public faculty list or institutional profile
+queens,https://www.queensu.ca/physics/people/people-directory?page=1,3,16|31,public faculty list or institutional profile
+queens,https://www.queensu.ca/physics/people/people-directory?page=3,5,31,public faculty list or institutional profile
+queens,https://www.queensu.ca/physics/people/people-directory?page=4,3,31,public faculty list or institutional profile
+queens,https://www.queensu.ca/physics/people/people-directory?page=5,6,31,public faculty list or institutional profile
+queens,https://www.queensu.ca/physics/people/people-directory?page=6,1,31,public faculty list or institutional profile
+queens,https://www.queensu.ca/physics/people/people-directory?page=7,4,31,public faculty list or institutional profile
+queens,https://www.queensu.ca/physics/people/people-directory?page=8,5,31,public faculty list or institutional profile
+queens,https://www.queensu.ca/physics/people/people-directory?page=9,6,16|31,public faculty list or institutional profile
+redeemer,https://www.redeemer.ca/programs/chemistry/,2,16,public faculty list or institutional profile
+redeemer,https://www.redeemer.ca/programs/mathematics/,2,26,public faculty list or institutional profile
+regina,https://www.uregina.ca/science/chem-biochem/directory/faculty/index.html,14,16,public faculty list or institutional profile
+regina,https://www.uregina.ca/science/mathstat/directory/faculty/index.html,25,26,public faculty list or institutional profile
+regina,https://www.uregina.ca/science/physics/directory/index.html,12,31,public faculty list or institutional profile
+rmc,https://www.rmc-cmr.ca/en/chemistry-and-chemical-engineering/chemistry-and-chemical-engineering-teaching-and-research-staff,7,16|31,public faculty list or institutional profile
+rmc,https://www.rmc-cmr.ca/en/mathematics-and-computer-science/mcs-academic-staff,6,26|31,public faculty list or institutional profile
+rmc,https://www.rmc-cmr.ca/en/physics-space-science/academic-staff,14,31,public faculty list or institutional profile
+rmcsj,https://www.cmrsj-rmcsj.forces.gc.ca/cp-fs/dsn-sd/dsn-sd-fra.asp,8,16|26|31,public faculty list or institutional profile
+rru,https://www.royalroads.ca/people/matt-dodd,1,16,public faculty list or institutional profile
+sfu,https://www.sfu.ca/chemistry/department/faculty-staff/faculty.html,34,16|31,public faculty list or institutional profile
+sfu,https://www.sfu.ca/math/people/faculty.html,45,26,public faculty list or institutional profile
+sfu,https://www.sfu.ca/physics/people/faculty.html,29,31,public faculty list or institutional profile
+sfu,https://www.sfu.ca/stat-actsci/department/faculty/faculty-regular.html,26,26,public faculty list or institutional profile
+sherbrooke,https://www.usherbrooke.ca/chimie/departement/personnel/corps-professoral,17,16,public faculty list or institutional profile
+sherbrooke,https://www.usherbrooke.ca/mathematiques/nous-joindre/personnel/corps-professoral,14,26,public faculty list or institutional profile
+sherbrooke,https://www.usherbrooke.ca/physique/nous-joindre/corps-professoral,17,31,public faculty list or institutional profile
+smu,https://www.smu.ca/astronomy-physics/faculty-and-staff.html,10,31,public faculty list or institutional profile
+smu,https://www.smu.ca/chemistry/chemistry-faculty-and-staff.html,11,16,public faculty list or institutional profile
+smu,https://www.smu.ca/math-cs/faculty-and-staff.html,6,26|31,public faculty list or institutional profile
+stfx,https://www.stfx.ca/directory-department/531,6,31,public faculty list or institutional profile
+stfx,https://www.stfx.ca/directory-department/551,11,26,public faculty list or institutional profile
+stfx,https://www.stfx.ca/directory-department/616,14,16,public faculty list or institutional profile
+stmuc,https://stmu.ca/faculty/,1,16,public faculty list or institutional profile
+tmu,https://www.torontomu.ca/chemistry-biology/our-people/,16,16|26|31,public faculty list or institutional profile
+tmu,https://www.torontomu.ca/math/our-people/,23,26,public faculty list or institutional profile
+tmu,https://www.torontomu.ca/physics/our-people/,16,31,public faculty list or institutional profile
+trent,https://www.trentu.ca/chemistry/faculty-research/faculty,13,16|31,public faculty list or institutional profile
+trent,https://www.trentu.ca/math/faculty-research,13,26,public faculty list or institutional profile
+trent,https://www.trentu.ca/physics/faculty-research/faculty,8,16|31,public faculty list or institutional profile
+tru,https://www.tru.ca/science/departments/math/contact.html,19,26,public faculty list or institutional profile
+tru,https://www.tru.ca/science/departments/physical-sciences/chemistry/chemistry-faculty.html,10,16,public faculty list or institutional profile
+tru,https://www.tru.ca/science/departments/physical-sciences/physics/faculty.html,5,31,public faculty list or institutional profile
+twu,https://www.twu.ca/academics/faculty-natural-applied-sciences/chemistry,4,16,public faculty list or institutional profile
+twu,https://www.twu.ca/academics/faculty-natural-applied-sciences/mathematics,4,26|31,public faculty list or institutional profile
+ualberta,https://www.ualberta.ca/en/chemistry/people/faculty.html,34,16,existing directory
+ualberta,https://www.ualberta.ca/en/mathematical-and-statistical-sciences/people/academic-staff.html,39,26|31,existing directory
+ualberta,https://www.ualberta.ca/en/physics/people/faculty.html,47,31,existing directory
+ubc,https://chemistry.ok.ubc.ca/about/contact/,17,16,existing directory
+ubc,https://mps.ok.ubc.ca/about/contact/,20,26|31,existing directory
+ubc,https://phas.ubc.ca/researchers,65,16|31,existing directory
+ubc,https://www.chem.ubc.ca/faculty,53,16|26|31,existing directory
+ubc,https://www.math.ubc.ca/about-our-department/directory,77,16|26|31,existing directory
+ucalgary,https://science.ucalgary.ca/chemistry/contacts/faculty-members,37,16,public faculty list or institutional profile
+ucalgary,https://science.ucalgary.ca/mathematics-statistics/contacts/faculty-members,52,26|31,public faculty list or institutional profile
+ucalgary,https://science.ucalgary.ca/physics-astronomy/contacts/faculty-members,38,16|31,public faculty list or institutional profile
+udem,https://chimie.umontreal.ca/en/repertoire-departement/professeurs/,34,16|31,public faculty list or institutional profile
+udem,https://dms.umontreal.ca/fr/repertoire-departement/professeurs,34,26,public faculty list or institutional profile
+udem,https://phys.umontreal.ca/repertoire-departement/professeurs/,32,16|31,public faculty list or institutional profile
+ufv,https://www.ufv.ca/chemistry/contact-us/faculty/,12,16,public faculty list or institutional profile
+ufv,https://www.ufv.ca/math/contact-us/faculty/,23,26,public faculty list or institutional profile
+ufv,https://www.ufv.ca/physics/contact-us/faculty/,7,31,public faculty list or institutional profile
+ulaval,https://www.fsg.ulaval.ca/corps-professoral?tx_fsgpeople%5Bfilter%5D%5B%5D=departments%3AChimie&tx_fsgpeople%5Bpage%5D=1,11,16,public faculty list or institutional profile
+ulaval,https://www.fsg.ulaval.ca/corps-professoral?tx_fsgpeople%5Bfilter%5D%5B%5D=departments%3AChimie&tx_fsgpeople%5Bpage%5D=2,6,16,public faculty list or institutional profile
+ulaval,https://www.fsg.ulaval.ca/corps-professoral?tx_fsgpeople%5Bfilter%5D%5B%5D=departments%3AMath%C3%A9matiques%20et%20statistique&tx_fsgpeople%5Bpage%5D=1,12,26,public faculty list or institutional profile
+ulaval,https://www.fsg.ulaval.ca/corps-professoral?tx_fsgpeople%5Bfilter%5D%5B%5D=departments%3AMath%C3%A9matiques%20et%20statistique&tx_fsgpeople%5Bpage%5D=2,11,26,public faculty list or institutional profile
+ulaval,https://www.fsg.ulaval.ca/corps-professoral?tx_fsgpeople%5Bfilter%5D%5B%5D=departments%3APhysique%2C%20g%C3%A9nie%20physique%20et%20optique&tx_fsgpeople%5Bpage%5D=1,12,31,public faculty list or institutional profile
+ulaval,https://www.fsg.ulaval.ca/corps-professoral?tx_fsgpeople%5Bfilter%5D%5B%5D=departments%3APhysique%2C%20g%C3%A9nie%20physique%20et%20optique&tx_fsgpeople%5Bpage%5D=2,10,31,public faculty list or institutional profile
+uleth,https://www.ulethbridge.ca/artsci/chemistry-biochemistry/meet-our-faculty-staff,24,16|26|31,public faculty list or institutional profile
+uleth,https://www.ulethbridge.ca/artsci/math-computer-science/mathematics-statistics,14,26,public faculty list or institutional profile
+uleth,https://www.ulethbridge.ca/artsci/physics-astronomy/meet-our-faculty-staff,12,26|31,public faculty list or institutional profile
+umanitoba,https://umanitoba.ca/science/directory/mathematics,35,26,public faculty list or institutional profile
+umanitoba,https://www.umanitoba.ca/science/directory/chemistry,31,16,public faculty list or institutional profile
+umanitoba,https://www.umanitoba.ca/science/directory/physics-and-astronomy,24,26|31,public faculty list or institutional profile
+unb,https://www.unb.ca/fredericton/science/depts/chemistry/faculty.html,14,16|26|31,public faculty list or institutional profile
+unb,https://www.unb.ca/fredericton/science/depts/math-stats/faculty.html,21,16|26|31,public faculty list or institutional profile
+unb,https://www.unb.ca/fredericton/science/depts/physics/faculty.html,12,16|31,public faculty list or institutional profile
+unb,https://www.unb.ca/saintjohn/sase/dept/math/people.html,8,26,public faculty list or institutional profile
+unb,https://www.unb.ca/saintjohn/sase/dept/physics/people.html,1,31,public faculty list or institutional profile
+unbc,https://www.unbc.ca/chemistry/faculty,8,16,public faculty list or institutional profile
+unbc,https://www.unbc.ca/mathematics-and-statistics/faculty,8,26,public faculty list or institutional profile
+unbc,https://www.unbc.ca/physics/physics-faculty,8,31,public faculty list or institutional profile
+unf,https://www.unfc.ca/directory/abdul-munam,1,16,public faculty list or institutional profile
+uoft,https://chemistry.utoronto.ca,88,16|31,existing directory
+uoft,https://mathematics.utoronto.ca,103,26,existing directory
+uoft,https://physics.utoronto.ca,95,31,existing directory
+uoft,https://utm.utoronto.ca,24,16|26|31,existing directory
+uoft,https://utsc.utoronto.ca/physsci,10,16|31,existing directory
+uottawa,https://www.uottawa.ca/faculty-science/chemistry-biomolecular-sciences/professor-directory,41,16|31,public faculty list or institutional profile
+uottawa,https://www.uottawa.ca/faculty-science/mathematics-statistics/professor-directory,42,26|31,public faculty list or institutional profile
+uottawa,https://www.uottawa.ca/faculty-science/physics/professor-directory,39,16|26|31,public faculty list or institutional profile
+upei,https://www.upei.ca/directory?field_departments_all_target_id=11905&field_search_name_value=,8,26|31,public faculty list or institutional profile
+upei,https://www.upei.ca/directory?field_departments_all_target_id=11931&field_search_name_value=,13,16,public faculty list or institutional profile
+upei,https://www.upei.ca/directory?field_departments_all_target_id=11936&field_search_name_value=,5,31,public faculty list or institutional profile
+uqac,https://www.uqac.ca/dim/equipe/administration-et-professeur-e-s/,2,26,public faculty list or institutional profile
+uqam,https://chimie.uqam.ca/corps-professoral/professeurs/,20,16,public faculty list or institutional profile
+uqam,https://math.uqam.ca/corps-professoral/professeurs/professeurs-reguliers/,45,26,public faculty list or institutional profile
+uqar,https://www.uqar.ca/luniversite/departements-et-corps-professoral/departements/departement-de-biologie-chimie-et-geographie/,6,16,public faculty list or institutional profile
+uqar,https://www.uqar.ca/luniversite/departements-et-corps-professoral/departements/departement-de-mathematiques-informatique-et-genie/,2,26|31,public faculty list or institutional profile
+uqat,https://www.uqat.ca/bottin/personnel/plante-benoit/,1,16,public faculty list or institutional profile
+uqo,https://uqo.ca/dep/informatique-ingenierie/846/corps-professoral-personnes-chargees-cours,7,16|26|31,public faculty list or institutional profile
+uqtr,https://oraprdnt.uqtr.uquebec.ca/portail/gscw031?owa_no_fiche=68&owa_no_site=1215,9,16,public faculty list or institutional profile
+uqtr,https://oraprdnt.uqtr.uquebec.ca/portail/gscw031?owa_no_fiche=71&owa_no_site=1215,5,31,public faculty list or institutional profile
+usask,https://artsandscience.usask.ca/chemistry/people/,21,16,public faculty list or institutional profile
+usask,https://artsandscience.usask.ca/math/people/,23,26,public faculty list or institutional profile
+usask,https://artsandscience.usask.ca/profile/ABourassa,1,31,public faculty list or institutional profile
+usask,https://artsandscience.usask.ca/profile/AMoewes,1,31,public faculty list or institutional profile
+usask,https://artsandscience.usask.ca/profile/ASmolyakov,1,31,public faculty list or institutional profile
+usask,https://artsandscience.usask.ca/profile/CRangacharyulu,1,31,public faculty list or institutional profile
+usask,https://artsandscience.usask.ca/profile/GSarty,1,31,public faculty list or institutional profile
+usask,https://artsandscience.usask.ca/profile/LCouedel,1,31,public faculty list or institutional profile
+usask,https://artsandscience.usask.ca/profile/MBoland,1,31,public faculty list or institutional profile
+usask,https://artsandscience.usask.ca/profile/MBradley,1,31,public faculty list or institutional profile
+usask,https://artsandscience.usask.ca/profile/MToohey,1,31,public faculty list or institutional profile
+usask,https://artsandscience.usask.ca/profile/RGreen,1,31,public faculty list or institutional profile
+usask,https://artsandscience.usask.ca/profile/STegtmeier,1,31,public faculty list or institutional profile
+usask,https://artsandscience.usask.ca/profile/yay451,1,31,public faculty list or institutional profile
+uvic,https://www.uvic.ca/science/chemistry/faculty-staff/index.php,22,16|31,public faculty list or institutional profile
+uvic,https://www.uvic.ca/science/math-statistics/people/home/faculty/index.php,31,26,public faculty list or institutional profile
+uvic,https://www.uvic.ca/science/physics/people/people/faculty/,29,16|31,public faculty list or institutional profile
+uwinnipeg,https://www.uwinnipeg.ca/academics/calendar/docs/chem.pdf,13,16|31,public faculty list or institutional profile
+uwinnipeg,https://www.uwinnipeg.ca/academics/calendar/docs/math.pdf,14,26,public faculty list or institutional profile
+uwinnipeg,https://www.uwinnipeg.ca/academics/calendar/docs/phys.pdf,11,31,public faculty list or institutional profile
+viu,https://scitech.viu.ca/chemistry/faculty,8,16,public faculty list or institutional profile
+viu,https://scitech.viu.ca/mathematics/faculty,6,26,public faculty list or institutional profile
+viu,https://scitech.viu.ca/physics-engineering-astronomy/faculty,7,31,public faculty list or institutional profile
+waterloo,https://uwaterloo.ca/applied-mathematics/department-members/faculty-members,31,26|31,existing directory
+waterloo,https://uwaterloo.ca/chemistry/our-people/professors,44,16|31,existing directory
+waterloo,https://uwaterloo.ca/combinatorics-and-optimization/our-people/faculty,33,26|31,existing directory
+waterloo,https://uwaterloo.ca/physics-astronomy/contacts,43,31,existing directory
+waterloo,https://uwaterloo.ca/pure-mathematics/department-members/faculty-members,27,26,existing directory
+western,https://www.math.uwo.ca/faculty/index.html,30,26,public faculty list or institutional profile
+western,https://www.physics.uwo.ca/people/faculty/index.html,32,26|31,public faculty list or institutional profile
+western,https://www.uwo.ca/chem/people/faculty/index.html,31,16,public faculty list or institutional profile
+windsor,https://www.uwindsor.ca/science/chemistry/458/faculty,21,16,public faculty list or institutional profile
+windsor,https://www.uwindsor.ca/science/math/698/faculty-members,16,26,public faculty list or institutional profile
+windsor,https://www.uwindsor.ca/science/physics/434/faculty-and-staff,6,31,public faculty list or institutional profile
+york,https://www.yorku.ca/science/mathstats/people/,52,26,public faculty list or institutional profile
+york,https://www.yorku.ca/science/physics/people/,23,31,public faculty list or institutional profile
+york,https://www.yorku.ca/science/profiles/chemistry/,25,16,public faculty list or institutional profile
+yukon,https://www.yukonu.ca/experts/search?expertise=mathematics,1,26|31,public faculty list or institutional profile
