@@ -4,6 +4,8 @@
 
 **[进入研究图谱](https://felixjiashengfu.github.io/university-science-research-network/)** · [全部院校](https://felixjiashengfu.github.io/university-science-research-network/schools/) · [加拿大地图](https://felixjiashengfu.github.io/university-science-research-network/canada/) · [只看加拿大新增院校](https://felixjiashengfu.github.io/university-science-research-network/canada/?scope=new#directory) · [English](https://felixjiashengfu.github.io/university-science-research-network/canada/?lang=en)
 
+<a href="https://github.com/FelixJiashengFu/university-science-research-network#start-of-content" title="打开仓库后，点击右上角的 Star"><img src=".github/star-zh.svg" width="182" height="36" alt="在 GitHub 点星 · university-science-research-network"></a>
+
 ## 加拿大高校数理化研究网络
 
 [![加拿大跨校合著地图与校内研究数据](canada/images/map.png)](https://felixjiashengfu.github.io/university-science-research-network/canada/)
