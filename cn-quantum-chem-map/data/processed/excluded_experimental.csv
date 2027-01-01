@@ -1,39 +1,42 @@
 openalex_id,name,institution,corpus_papers,theory_title_share
 A5043774200,Gaopeng Shi,Anhui Normal University,11,0.0
-A5083966009,Yuzhu Liu,Anhui University of Science and Technology,32,0.062
-A5030351060,Jia‐Bi Ma,Beijing Institute of Technology,25,0.16
-A5004530270,Yongjun Lü,Beijing Institute of Technology,24,0.208
-A5123694891,Jiaguo Yu,China University of Geosciences,17,0.059
-A5062094318,Qian Gou,Chongqing University,33,0.152
+A5030351060,Jia‐Bi Ma,Beijing Institute of Technology,27,0.185
+A5004530270,Yongjun Lü,Beijing Institute of Technology,25,0.2
+A5101713768,Zhenhua Zhang,Changsha University of Science and Technology,36,0.194
+A5123694891,Jiaguo Yu,China University of Geosciences,15,0.067
+A5062094318,Qian Gou,Chongqing University,34,0.147
+A5041173223,Xueming Yang,Dalian Institute of Chemical Physics,240,0.113
+A5089484795,Zefeng Ren,Dalian Institute of Chemical Physics,32,0.031
 A5043161715,Kopin Liu,Dalian Institute of Chemical Physics,29,0.103
-A5025624326,Haiping Fang,East China University of Science and Technology,64,0.188
-A5054462371,Haiping Fang,East China University of Science and Technology,18,0.222
-A5102742885,Pimo He,Fuyao University of Science and Technology,41,0.244
+A5025624326,Haiping Fang,East China University of Science and Technology,81,0.21
+A5115602739,Fengyan Wang,Fudan University,21,0.048
+A5105353193,Wei-Ming Sun,Fujian Medical University,10,0.2
 A5010934956,Tangming Mo,Guangxi University,14,0.214
-A5100436534,Li‐Min Wang,Hebei University of Technology,35,0.171
+A5025401105,Yu-Fang Liu,Henan Normal University,11,0.182
 A5055004452,Samantha Jenkins,Hunan Normal University,91,0.22
-A5083692659,Rong-Yao Yang,Hunan University of Science and Technology,13,0.077
-A5112621478,Jie Yang,Institute of Modern Physics,23,0.217
+A5083692659,Rong-Yao Yang,Hunan University of Science and Technology,14,0.143
+A5115602711,Jianping Wang,Institute of Chemistry,76,0.197
 A5078771565,Feng Wei,Jianghan University,13,0.077
-A5100389666,Bing Zhang,Jiangsu University,40,0.2
-A5003768992,Zhiwei Men,Jilin University,80,0.175
-A5041380913,Zhong‐hua Cui,Jilin University,48,0.062
-A5100973485,Chenglin Sun,Jilin University,44,0.136
+A5003768992,Zhiwei Men,Jilin University,83,0.181
+A5041380913,Zhong‐hua Cui,Jilin University,51,0.059
+A5071907234,Yunfang Li,Linyi University,20,0.15
+A5083966009,Yuzhu Liu,Nanjing University of Information Science and Technology,35,0.086
 A5066078068,Jiaye Su,Nanjing University of Science and Technology,54,0.13
 A5002988673,Hong-Guang Duan,Ningbo University,27,0.074
 A5034270072,Limei Xu,Peking University,40,0.2
-A5115602711,Jianping Wang,Peking University,76,0.197
-A5000377945,Ming D. Ma,Research Institute of Tsinghua University in Shenzhen,34,0.147
-A5026945426,Hongtao Bian,Shaanxi Normal University,41,0.122
-A5030069001,Jin‐Chang Guo,Shanxi University,51,0.059
+A5026945426,Hongtao Bian,Shaanxi Normal University,44,0.159
 A5100785203,Hua‐Jin Zhai,Shanxi University,52,0.231
+A5030069001,Jin‐Chang Guo,Shanxi University,51,0.059
 A5068255769,Yan‐Bo Wu,Shanxi University,43,0.209
-A5048756404,Xiaolin Lü,Southeast University,37,0.189
-A5037984104,Chuangang Ning,Tsinghua University,62,0.226
-A5089484795,Zefeng Ren,University of Science and Technology of China,33,0.03
+A5048756404,Xiaolin Lü,Southeast University,38,0.211
+A5037984104,Chuangang Ning,Tsinghua University,65,0.231
+A5000377945,Ming D. Ma,Tsinghua University,35,0.143
+A5100399763,Shilin Liu,University of Science and Technology of China,43,0.233
 A5043124433,Shuji Ye,University of Science and Technology of China,37,0.054
-A5021600387,Linxi Zhang,University of Science and Technology of China,51,0.137
 A5083494373,Dong Long,University of Science and Technology of China,10,0.2
-A5101951349,Ke Lin,Xidian University,21,0.143
+A5101951349,Ke Lin,Xidian University,25,0.12
 A5113601980,Quan Du,Xihua University,11,0.091
-A5041173223,Xueming Yang,Zhejiang Normal University,236,0.114
+A5100436534,Li‐Min Wang,Yanshan University,45,0.222
+A5102742885,Pimo He,Zhejiang University,42,0.238
+A5021600387,Linxi Zhang,Zhejiang University,59,0.136
+A5100389666,Bing Zhang,Zhengzhou University,46,0.174

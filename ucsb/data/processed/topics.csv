@@ -1,8 +1,8 @@
 topic_id,topic,subfield,field,n_profs,depts
+T10025,Black Holes and Theoretical Physics,Nuclear and High Energy Physics,Physics and Astronomy,17,Mathematics/Physics
 T10048,Particle physics theoretical and experimental studies,Nuclear and High Energy Physics,Physics and Astronomy,17,Mathematics/Physics
 T10657,Topological Materials and Phenomena,Condensed Matter Physics,Physics and Astronomy,17,Chemistry & Biochemistry/Mathematics/Physics
 T10382,Quantum and electron transport phenomena,Condensed Matter Physics,Physics and Astronomy,16,Chemistry & Biochemistry/Mathematics/Physics
-T10025,Black Holes and Theoretical Physics,Nuclear and High Energy Physics,Physics and Astronomy,14,Mathematics/Physics
 T10095,Cosmology and Gravitation Theories,Astronomy and Astrophysics,Physics and Astronomy,14,Physics
 T10037,Physics of Superconductivity and Magnetism,Condensed Matter Physics,Physics and Astronomy,14,Chemistry & Biochemistry/Physics
 T10044,Protein Structure and Dynamics,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",14,Chemistry & Biochemistry/Physics
@@ -25,8 +25,8 @@ T12141,Fluid Dynamics and Thin Films,Computational Mechanics,Engineering,9,Chemi
 T10045,Organic Electronics and Photovoltaics,Electrical and Electronic Engineering,Engineering,9,Chemistry & Biochemistry/Mathematics
 T12044,Advanced Physical and Chemical Molecular Interactions,Physical and Theoretical Chemistry,Chemistry,9,Chemistry & Biochemistry/Mathematics/Physics
 T10407,Lipid Membrane Structure and Behavior,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",9,Chemistry & Biochemistry/Mathematics/Physics
+T10683,Mass Spectrometry Techniques and Applications,Spectroscopy,Chemistry,9,Chemistry & Biochemistry/Physics
 T11747,Metal-Catalyzed Oxygenation Mechanisms,Inorganic Chemistry,Chemistry,9,Chemistry & Biochemistry
-T10092,Organometallic Complex Synthesis and Catalysis,Organic Chemistry,Chemistry,9,Chemistry & Biochemistry
 T10022,Semiconductor Quantum Structures and Devices,Condensed Matter Physics,Physics and Astronomy,8,Chemistry & Biochemistry/Mathematics/Physics
 T11261,Quantum chaos and dynamical systems,Statistical and Nonlinear Physics,Physics and Astronomy,8,Chemistry & Biochemistry/Mathematics/Physics
 T10002,Advanced Chemical Physics Studies,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,8,Chemistry & Biochemistry/Mathematics
@@ -34,10 +34,9 @@ T11090,Dark Matter and Cosmic Phenomena,Nuclear and High Energy Physics,Physics 
 T11415,Noncommutative and Quantum Gravity Theories,Nuclear and High Energy Physics,Physics and Astronomy,8,Physics
 T11960,Relativity and Gravitational Theory,Astronomy and Astrophysics,Physics and Astronomy,8,Physics
 T10622,Quantum Mechanics and Applications,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,8,Chemistry & Biochemistry/Physics
-T10683,Mass Spectrometry Techniques and Applications,Spectroscopy,Chemistry,8,Chemistry & Biochemistry/Physics
 T10131,Gold and Silver Nanoparticles Synthesis and Applications,"Electronic, Optical and Magnetic Materials",Materials Science,8,Chemistry & Biochemistry/Physics
+T10092,Organometallic Complex Synthesis and Catalysis,Organic Chemistry,Chemistry,8,Chemistry & Biochemistry
 T10049,Magnetic properties of thin films,Condensed Matter Physics,Physics and Astronomy,7,Chemistry & Biochemistry/Mathematics/Physics
-T11206,Model Reduction and Neural Networks,Statistical and Nonlinear Physics,Physics and Astronomy,7,Mathematics/Physics
 T11022,Spectral Theory in Mathematical Physics,Mathematical Physics,Mathematics,7,Mathematics/Physics
 T10304,Geometric and Algebraic Topology,Geometry and Topology,Mathematics,7,Mathematics/Physics
 T10682,Quantum Computing Algorithms and Architecture,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,7,Mathematics/Physics
@@ -55,11 +54,10 @@ T10405,Advanced Polymer Synthesis and Characterization,Organic Chemistry,Chemist
 T10061,Algebraic Geometry and Number Theory,Geometry and Topology,Mathematics,6,Mathematics
 T10248,Nonlinear Waves and Solitons,Statistical and Nonlinear Physics,Physics and Astronomy,6,Mathematics/Physics
 T11471,Block Copolymer Self-Assembly,Materials Chemistry,Materials Science,6,Chemistry & Biochemistry/Mathematics/Physics
-T10492,Microtubule and mitosis dynamics,Cell Biology,"Biochemistry, Genetics and Molecular Biology",6,Mathematics/Physics
+T11206,Model Reduction and Neural Networks,Statistical and Nonlinear Physics,Physics and Astronomy,6,Mathematics/Physics
 T10412,Microfluidic and Capillary Electrophoresis Applications,Biomedical Engineering,Engineering,6,Chemistry & Biochemistry/Mathematics/Physics
 T10744,Astrophysical Phenomena and Observations,Astronomy and Astrophysics,Physics and Astronomy,6,Physics
 T11323,Gamma-ray bursts and supernovae,Astronomy and Astrophysics,Physics and Astronomy,6,Physics
-T11449,Mechanical and Optical Resonators,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,6,Physics
 T11737,Advanced Materials and Mechanics,Mechanical Engineering,Engineering,6,Chemistry & Biochemistry/Physics
 T10325,Astro and Planetary Science,Space and Planetary Science,Earth and Planetary Sciences,6,Chemistry & Biochemistry/Physics
 T10566,Laser-Matter Interactions and Applications,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,6,Chemistry & Biochemistry/Physics
@@ -73,26 +71,28 @@ T10013,Asymmetric Synthesis and Catalysis,Organic Chemistry,Chemistry,6,Chemistr
 T10956,Fullerene Chemistry and Applications,Organic Chemistry,Chemistry,6,Chemistry & Biochemistry
 T11989,Oxidative Organic Chemistry Reactions,Organic Chemistry,Chemistry,6,Chemistry & Biochemistry
 T10389,Polymer crystallization and properties,Polymers and Plastics,Materials Science,6,Chemistry & Biochemistry
-T11825,Catalysis and Oxidation Reactions,Catalysis,Chemical Engineering,6,Chemistry & Biochemistry
 T11680,Advanced Algebra and Geometry,Algebra and Number Theory,Mathematics,5,Mathematics
 T10752,Terahertz technology and applications,Electrical and Electronic Engineering,Engineering,5,Chemistry & Biochemistry/Mathematics/Physics
 T11654,Advanced Mathematical Physics Problems,Mathematical Physics,Mathematics,5,Mathematics
 T11087,Solidification and crystal growth phenomena,Materials Chemistry,Materials Science,5,Chemistry & Biochemistry/Mathematics/Physics
 T10339,Advanced Numerical Methods in Computational Mathematics,Computational Mechanics,Engineering,5,Mathematics
+T10287,Algebraic structures and combinatorial models,Geometry and Topology,Mathematics,5,Mathematics/Physics
 T12351,Geometry and complex manifolds,Geometry and Topology,Mathematics,5,Mathematics
 T11382,Fluid Dynamics and Heat Transfer,Computational Mechanics,Engineering,5,Chemistry & Biochemistry/Mathematics/Physics
 T11948,Machine Learning in Materials Science,Materials Chemistry,Materials Science,5,Chemistry & Biochemistry/Mathematics
-T11152,Stochastic processes and statistical mechanics,Mathematical Physics,Mathematics,5,Mathematics/Physics
 T11520,Advanced Thermodynamics and Statistical Mechanics,Statistical and Nonlinear Physics,Physics and Astronomy,5,Chemistry & Biochemistry/Mathematics/Physics
 T11716,Random Matrices and Applications,Statistics and Probability,Mathematics,5,Physics
 T10463,Pulsars and Gravitational Waves Research,Astronomy and Astrophysics,Physics and Astronomy,5,Physics
+T11449,Mechanical and Optical Resonators,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,5,Physics
 T10020,Quantum Information and Cryptography,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,5,Physics
 T11414,Quantum optics and atomic interactions,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,5,Chemistry & Biochemistry/Physics
 T11683,Quantum and Classical Electrodynamics,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,5,Chemistry & Biochemistry/Physics
 T11484,Adaptive optics and wavefront sensing,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,5,Physics
 T10540,Advanced Fluorescence Microscopy Techniques,Biophysics,"Biochemistry, Genetics and Molecular Biology",5,Chemistry & Biochemistry/Physics
 T13531,Surface and Thin Film Phenomena,Condensed Matter Physics,Physics and Astronomy,5,Chemistry & Biochemistry/Physics
+T10492,Microtubule and mitosis dynamics,Cell Biology,"Biochemistry, Genetics and Molecular Biology",5,Physics
 T10295,Plasmonic and Surface Plasmon Research,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,5,Chemistry & Biochemistry/Physics
+T11809,Advanced NMR Techniques and Applications,Spectroscopy,Chemistry,5,Chemistry & Biochemistry/Physics
 T10086,Alzheimer's disease research and treatments,Cellular and Molecular Neuroscience,Neuroscience,5,Chemistry & Biochemistry/Physics
 T10321,Quantum Dots Synthesis And Properties,Materials Chemistry,Materials Science,5,Chemistry & Biochemistry/Physics
 T10404,Enzyme Catalysis and Immobilization,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",5,Chemistry & Biochemistry
@@ -103,13 +103,15 @@ T10701,Radical Photochemical Reactions,Organic Chemistry,Chemistry,5,Chemistry &
 T11549,Synthetic Organic Chemistry Methods,Organic Chemistry,Chemistry,5,Chemistry & Biochemistry
 T10281,"Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",Electrical and Electronic Engineering,Engineering,5,Chemistry & Biochemistry
 T10810,Polymer composites and self-healing,Polymers and Plastics,Materials Science,5,Chemistry & Biochemistry
+T11825,Catalysis and Oxidation Reactions,Catalysis,Chemical Engineering,5,Chemistry & Biochemistry
 T10192,Catalytic Processes in Materials Science,Materials Chemistry,Materials Science,5,Chemistry & Biochemistry
 T10360,Fluid Dynamics and Turbulent Flows,Computational Mechanics,Engineering,4,Mathematics/Physics
 T10244,Chaos control and synchronization,Statistical and Nonlinear Physics,Physics and Astronomy,4,Mathematics/Physics
-T10287,Algebraic structures and combinatorial models,Geometry and Topology,Mathematics,4,Mathematics
+T10940,Navier-Stokes equation solutions,Applied Mathematics,Mathematics,4,Mathematics/Physics
 T10194,Nonlinear Partial Differential Equations,Applied Mathematics,Mathematics,4,Mathematics
 T11416,Numerical Solvers for Ordinary Differential Equations,Numerical Analysis,Mathematics,4,Chemistry & Biochemistry/Mathematics
 T10899,Advanced Operator Algebra Research,Mathematical Physics,Mathematics,4,Mathematics/Physics
+T13495,Biographical and Historical Analysis,History,Arts and Humanities,4,Chemistry & Biochemistry/Mathematics/Physics
 T10621,Gene Regulatory Network Analysis,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",4,Chemistry & Biochemistry/Mathematics/Physics
 T10607,Magnetic and transport properties of perovskites and related materials,"Electronic, Optical and Magnetic Materials",Materials Science,4,Chemistry & Biochemistry/Physics
 T10666,Photonic Crystals and Applications,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,4,Chemistry & Biochemistry/Physics
@@ -127,11 +129,9 @@ T12381,Electron Spin Resonance Studies,Spectroscopy,Chemistry,4,Chemistry & Bioc
 T11746,Inorganic and Organometallic Chemistry,Inorganic Chemistry,Chemistry,4,Chemistry & Biochemistry
 T10735,Mesoporous Materials and Catalysis,Materials Chemistry,Materials Science,4,Chemistry & Biochemistry
 T11231,Microbial Fuel Cells and Bioremediation,Environmental Engineering,Environmental Science,4,Chemistry & Biochemistry
-T10338,Advanced Sensor and Energy Harvesting Materials,Biomedical Engineering,Engineering,4,Chemistry & Biochemistry
 T13649,Advanced Synthetic Organic Chemistry,Organic Chemistry,Chemistry,4,Chemistry & Biochemistry
 T12228,Coordination Chemistry and Organometallics,Organic Chemistry,Chemistry,4,Chemistry & Biochemistry
 T10911,Chemical Synthesis and Analysis,Organic Chemistry,Chemistry,4,Chemistry & Biochemistry
-T11809,Advanced NMR Techniques and Applications,Spectroscopy,Chemistry,4,Chemistry & Biochemistry
 T10871,Catalytic Alkyne Reactions,Organic Chemistry,Chemistry,4,Chemistry & Biochemistry
 T12327,Various Chemistry Research Topics,Education,Social Sciences,4,Chemistry & Biochemistry
 T12191,Physical Organic Chemistry and Reaction Kinetics,Organic Chemistry,Chemistry,4,Chemistry & Biochemistry
@@ -146,7 +146,6 @@ T12893,Organic Chemistry Cycloaddition Reactions,Organic Chemistry,Chemistry,4,C
 T12285,Surface Chemistry and Catalysis,Physical and Theoretical Chemistry,Chemistry,4,Chemistry & Biochemistry
 T10030,Electrocatalysts for Energy Conversion,"Renewable Energy, Sustainability and the Environment",Energy,4,Chemistry & Biochemistry
 T10096,Metal-Organic Frameworks: Synthesis and Applications,Inorganic Chemistry,Chemistry,4,Chemistry & Biochemistry
-T10940,Navier-Stokes equation solutions,Applied Mathematics,Mathematics,3,Mathematics
 T11829,Mathematical Biology Tumor Growth,Modeling and Simulation,Mathematics,3,Mathematics
 T11049,Advanced Harmonic Analysis Research,Applied Mathematics,Mathematics,3,Mathematics
 T11210,Mathematical Analysis and Transform Methods,Applied Mathematics,Mathematics,3,Mathematics
@@ -155,6 +154,7 @@ T10923,Force Microscopy Techniques and Applications,"Atomic and Molecular Physic
 T11915,Pickering emulsions and particle stabilization,Materials Chemistry,Materials Science,3,Chemistry & Biochemistry/Mathematics/Physics
 T10413,High-pressure geophysics and materials,Geophysics,Earth and Planetary Sciences,3,Chemistry & Biochemistry/Mathematics
 T12588,Electronic and Structural Properties of Oxides,Materials Chemistry,Materials Science,3,Chemistry & Biochemistry/Physics
+T10093,Nuclear physics research studies,Nuclear and High Energy Physics,Physics and Astronomy,3,Chemistry & Biochemistry/Physics
 T10818,Astrophysics and Cosmic Phenomena,Nuclear and High Energy Physics,Physics and Astronomy,3,Physics
 T10478,Diamond and Carbon-based Materials Research,Materials Chemistry,Materials Science,3,Physics
 T10299,Photonic and Optical Devices,Electrical and Electronic Engineering,Engineering,3,Physics
@@ -169,11 +169,12 @@ T10725,RNA Interference and Gene Delivery,Molecular Biology,"Biochemistry, Genet
 T10604,RNA Research and Splicing,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",3,Chemistry & Biochemistry/Physics
 T12648,Academic Writing and Publishing,Library and Information Sciences,Social Sciences,3,Chemistry & Biochemistry
 T10855,Amyotrophic Lateral Sclerosis Research,Clinical Neurology,Medicine,3,Chemistry & Biochemistry
-T13495,Biographical and Historical Analysis,History,Arts and Humanities,3,Chemistry & Biochemistry/Physics
 T10612,Magnetism in coordination complexes,"Electronic, Optical and Magnetic Materials",Materials Science,3,Chemistry & Biochemistry/Physics
 T10301,Mitochondrial Function and Pathology,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",3,Chemistry & Biochemistry/Physics
 T11341,Boron and Carbon Nanomaterials Research,Materials Chemistry,Materials Science,3,Chemistry & Biochemistry/Physics
 T12136,Vanadium and Halogenation Chemistry,Inorganic Chemistry,Chemistry,3,Chemistry & Biochemistry
+T10338,Advanced Sensor and Energy Harvesting Materials,Biomedical Engineering,Engineering,3,Chemistry & Biochemistry
+T11831,Chemical Synthesis and Reactions,Organic Chemistry,Chemistry,3,Chemistry & Biochemistry
 T11279,Lanthanide and Transition Metal Complexes,Materials Chemistry,Materials Science,3,Chemistry & Biochemistry
 T10548,Catalytic Cross-Coupling Reactions,Organic Chemistry,Chemistry,3,Chemistry & Biochemistry
 T11281,Asymmetric Hydrogenation and Catalysis,Inorganic Chemistry,Chemistry,3,Chemistry & Biochemistry
@@ -187,7 +188,6 @@ T10353,Zeolite Catalysis and Synthesis,Inorganic Chemistry,Chemistry,3,Chemistry
 T10409,Fuel Cells and Related Materials,Electrical and Electronic Engineering,Engineering,3,Chemistry & Biochemistry
 T12557,Inorganic Chemistry and Materials,Inorganic Chemistry,Chemistry,3,Chemistry & Biochemistry
 T10110,earthquake and tectonic studies,Geophysics,Earth and Planetary Sciences,2,Mathematics/Physics
-T10990,Infection Control and Ventilation,Pulmonary and Respiratory Medicine,Medicine,2,Chemistry & Biochemistry/Mathematics
 T10593,Bacterial biofilms and quorum sensing,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",2,Mathematics/Physics
 T10054,Parallel Computing and Optimization Techniques,Hardware and Architecture,Computer Science,2,Chemistry & Biochemistry/Mathematics
 T10482,Mathematical and Theoretical Epidemiology and Ecology Models,Applied Mathematics,Mathematics,2,Mathematics/Physics
@@ -199,14 +199,15 @@ T10559,Particle Accelerators and Free-Electron Lasers,Electrical and Electronic 
 T10792,Matrix Theory and Algorithms,Computational Theory and Mathematics,Computer Science,2,Mathematics
 T11191,Mathematical functions and polynomials,Applied Mathematics,Mathematics,2,Mathematics
 T10588,Mathematical Dynamics and Fractals,Mathematical Physics,Mathematics,2,Mathematics/Physics
-T11262,Quantum Mechanics and Non-Hermitian Physics,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,2,Mathematics/Physics
+T12504,Mathematics and Applications,Geometry and Topology,Mathematics,2,Mathematics/Physics
 T12100,Advanced Mathematical Modeling in Engineering,Applied Mathematics,Mathematics,2,Mathematics
+T11152,Stochastic processes and statistical mechanics,Mathematical Physics,Mathematics,2,Mathematics/Physics
 T11031,Game Theory and Applications,Management Science and Operations Research,Decision Sciences,2,Mathematics
 T10067,Stochastic processes and financial applications,Finance,"Economics, Econometrics and Finance",2,Mathematics
 T11012,Gas Dynamics and Kinetic Theory,Applied Mathematics,Mathematics,2,Mathematics/Physics
-T10093,Nuclear physics research studies,Nuclear and High Energy Physics,Physics and Astronomy,2,Chemistry & Biochemistry/Physics
 T11429,Semiconductor Lasers and Optical Devices,Electrical and Electronic Engineering,Engineering,2,Physics
 T10251,Solar and Space Plasma Dynamics,Astronomy and Astrophysics,Physics and Astronomy,2,Physics
+T10346,Magnetic confinement fusion research,Nuclear and High Energy Physics,Physics and Astronomy,2,Physics
 T12612,Strong Light-Matter Interactions,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,2,Physics
 T10617,Cellular transport and secretion,Cell Biology,"Biochemistry, Genetics and Molecular Biology",2,Chemistry & Biochemistry/Physics
 T10320,Neural Networks and Applications,Artificial Intelligence,Computer Science,2,Physics
@@ -224,6 +225,7 @@ T10934,Heat shock proteins research,Molecular Biology,"Biochemistry, Genetics an
 T12788,Space Science and Extraterrestrial Life,Astronomy and Astrophysics,Physics and Astronomy,2,Chemistry & Biochemistry/Physics
 T11200,Electrodeposition and Electroless Coatings,"Surfaces, Coatings and Films",Materials Science,2,Chemistry & Biochemistry/Physics
 T11947,Molten salt chemistry and electrochemical processes,Electrochemistry,Chemistry,2,Chemistry & Biochemistry/Physics
+T12261,Statistical Mechanics and Entropy,Statistical and Nonlinear Physics,Physics and Astronomy,2,Physics
 T10294,Cell death mechanisms and regulation,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",2,Chemistry & Biochemistry/Physics
 T12220,Quantum Electrodynamics and Casimir Effect,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,2,Physics
 T11733,X-ray Spectroscopy and Fluorescence Analysis,Radiation,Physics and Astronomy,2,Chemistry & Biochemistry/Physics
@@ -243,11 +245,11 @@ T13221,Biological Activity of Diterpenoids and Biflavonoids,Organic Chemistry,Ch
 T10107,Ferroelectric and Piezoelectric Materials,Materials Chemistry,Materials Science,2,Chemistry & Biochemistry
 T13180,Chemistry and Chemical Engineering,Environmental Chemistry,Environmental Science,2,Chemistry & Biochemistry
 T12240,Nanomaterials for catalytic reactions,Organic Chemistry,Chemistry,2,Chemistry & Biochemistry
-T11831,Chemical Synthesis and Reactions,Organic Chemistry,Chemistry,2,Chemistry & Biochemistry
 T11440,Click Chemistry and Applications,Organic Chemistry,Chemistry,2,Chemistry & Biochemistry
 T10835,Carbohydrate Chemistry and Synthesis,Organic Chemistry,Chemistry,2,Chemistry & Biochemistry
 T11611,Cyclopropane Reaction Mechanisms,Organic Chemistry,Chemistry,2,Chemistry & Biochemistry
 T12189,Sulfur-Based Synthesis Techniques,Organic Chemistry,Chemistry,2,Chemistry & Biochemistry
+T10464,Crystal structures of chemical compounds,Inorganic Chemistry,Chemistry,2,Chemistry & Biochemistry
 T12410,Structural and Chemical Analysis of Organic and Inorganic Compounds,Organic Chemistry,Chemistry,2,Chemistry & Biochemistry
 T10817,Multicomponent Synthesis of Heterocycles,Organic Chemistry,Chemistry,2,Chemistry & Biochemistry
 T11395,Radiopharmaceutical Chemistry and Applications,"Radiology, Nuclear Medicine and Imaging",Medicine,2,Chemistry & Biochemistry
@@ -282,8 +284,10 @@ T10097,Luminescence Properties of Advanced Materials,Materials Chemistry,Materia
 T12506,Nuclear materials and radiation effects,Materials Chemistry,Materials Science,2,Chemistry & Biochemistry
 T10311,Advancements in Solid Oxide Fuel Cells,Materials Chemistry,Materials Science,2,Chemistry & Biochemistry
 T10896,Homotopy and Cohomology in Algebraic Topology,Mathematical Physics,Mathematics,1,Mathematics
+T10990,Infection Control and Ventilation,Pulmonary and Respiratory Medicine,Medicine,1,Mathematics
 T10447,Environmental Toxicology and Ecotoxicology,"Health, Toxicology and Mutagenesis",Environmental Science,1,Mathematics
 T11110,Stability and Controllability of Differential Equations,Control and Systems Engineering,Engineering,1,Mathematics
+T10644,Cryospheric studies and observations,Atmospheric Science,Earth and Planetary Sciences,1,Mathematics
 T10577,Hydrology and Sediment Transport Processes,Earth-Surface Processes,Earth and Planetary Sciences,1,Mathematics
 T10230,Marine and fisheries research,Aquatic Science,Agricultural and Biological Sciences,1,Mathematics
 T10865,Shape Memory Alloy Transformations,Materials Chemistry,Materials Science,1,Mathematics
@@ -291,6 +295,7 @@ T11222,Magnetic Properties and Applications,"Electronic, Optical and Magnetic Ma
 T13261,Elasticity and Wave Propagation,Mechanics of Materials,Engineering,1,Mathematics
 T11366,Elasticity and Material Modeling,Biomedical Engineering,Engineering,1,Mathematics
 T11558,Composite Material Mechanics,Mechanics of Materials,Engineering,1,Mathematics
+T10541,Nonlinear Differential Equations Analysis,Applied Mathematics,Mathematics,1,Mathematics
 T12162,Cellular Automata and Applications,Computational Theory and Mathematics,Computer Science,1,Mathematics
 T11567,semigroups and automata theory,Computational Theory and Mathematics,Computer Science,1,Mathematics
 T10374,Advanced Graph Theory Research,Computational Theory and Mathematics,Computer Science,1,Mathematics
@@ -300,15 +305,18 @@ T11822,Analytic and geometric function theory,Geometry and Topology,Mathematics,
 T10963,Advanced Optimization Algorithms Research,Numerical Analysis,Mathematics,1,Mathematics
 T11545,Advanced Banach Space Theory,Mathematical Physics,Mathematics,1,Mathematics
 T11564,Mathematical Inequalities and Applications,Applied Mathematics,Mathematics,1,Mathematics
+T13400,Mathematical and Theoretical Analysis,Mathematical Physics,Mathematics,1,Mathematics
+T12170,History and Theory of Mathematics,History and Philosophy of Science,Arts and Humanities,1,Mathematics
 T11435,Polynomial and algebraic computation,Computational Theory and Mathematics,Computer Science,1,Mathematics
+T13080,Advanced Differential Geometry Research,Geometry and Topology,Mathematics,1,Mathematics
 T12536,Topological and Geometric Data Analysis,Computational Theory and Mathematics,Computer Science,1,Mathematics
 T12056,Markov Chains and Monte Carlo Methods,Statistics and Probability,Mathematics,1,Mathematics
 T10514,Numerical methods in engineering,Mechanics of Materials,Engineering,1,Mathematics
-T12072,Machine Learning and Algorithms,Artificial Intelligence,Computer Science,1,Mathematics
-T11326,Stock Market Forecasting Methods,Management Science and Operations Research,Decision Sciences,1,Mathematics
 T10127,"Banking stability, regulation, efficiency",Finance,"Economics, Econometrics and Finance",1,Mathematics
 T10917,Smart Grid Security and Resilience,Control and Systems Engineering,Engineering,1,Mathematics
+T11326,Stock Market Forecasting Methods,Management Science and Operations Research,Decision Sciences,1,Mathematics
 T12814,Gaussian Processes and Bayesian Inference,Artificial Intelligence,Computer Science,1,Mathematics
+T10028,Topic Modeling,Artificial Intelligence,Computer Science,1,Mathematics
 T10500,Sparse and Compressive Sensing Techniques,Signal Processing,Computer Science,1,Mathematics
 T11273,Advanced Graph Neural Networks,Artificial Intelligence,Computer Science,1,Mathematics
 T12727,"Singular Perturbation, Asymptotics and Difference Schemes",Numerical Analysis,Mathematics,1,Mathematics
@@ -316,7 +324,6 @@ T10288,Fractional Differential Equations Solutions,Modeling and Simulation,Mathe
 T11230,Innovative Energy Harvesting Technologies,Mechanical Engineering,Engineering,1,Mathematics
 T12304,Radiative Heat Transfer Studies,Computational Mechanics,Engineering,1,Mathematics
 T11727,Advanced Algebra and Logic,Computational Theory and Mathematics,Computer Science,1,Mathematics
-T10346,Magnetic confinement fusion research,Nuclear and High Energy Physics,Physics and Astronomy,1,Physics
 T10490,Orbital Angular Momentum in Optics,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,1,Physics
 T10198,Heart Failure Treatment and Management,Cardiology and Cardiovascular Medicine,Medicine,1,Physics
 T10675,Mechanical Circulatory Support Devices,Cardiology and Cardiovascular Medicine,Medicine,1,Physics
@@ -375,7 +382,6 @@ T10962,Thermodynamic properties of mixtures,Fluid Flow and Transfer Processes,Ch
 T13300,Contemporary Social and Educational Issues,Sociology and Political Science,Social Sciences,1,Physics
 T14002,"Art, Technology, and Culture",Visual Arts and Performing Arts,Arts and Humanities,1,Physics
 T10249,Distributed Control Multi-Agent Systems,Control and Systems Engineering,Engineering,1,Physics
-T10289,European Union Policy and Governance,Political Science and International Relations,Social Sciences,1,Physics
 T10547,"Education, Achievement, and Giftedness",Developmental and Educational Psychology,Psychology,1,Physics
 T13418,Photocathodes and Microchannel Plates,Instrumentation,Physics and Astronomy,1,Physics
 T12300,Advanced Electrical Measurement Techniques,Electrical and Electronic Engineering,Engineering,1,Physics
@@ -386,6 +392,7 @@ T11527,3D IC and TSV technologies,Electrical and Electronic Engineering,Engineer
 T10245,Metamaterials and Metasurfaces Applications,"Electronic, Optical and Magnetic Materials",Materials Science,1,Physics
 T11897,Digital Holography and Microscopy,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,1,Physics
 T12050,Optical Polarization and Ellipsometry,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,1,Physics
+T11462,Museums and Cultural Heritage,Museology,Arts and Humanities,1,Physics
 T11111,Spectroscopy and Laser Applications,Spectroscopy,Chemistry,1,Physics
 T12748,Molecular spectroscopy and chirality,Spectroscopy,Chemistry,1,Physics
 T11650,Skin and Cellular Biology Research,Cell Biology,"Biochemistry, Genetics and Molecular Biology",1,Physics
@@ -394,7 +401,9 @@ T10059,Bone Tissue Engineering Materials,Biomedical Engineering,Engineering,1,Ph
 T12236,Photoreceptor and optogenetics research,Cellular and Molecular Neuroscience,Neuroscience,1,Physics
 T11131,Proteoglycans and glycosaminoglycans research,Cell Biology,"Biochemistry, Genetics and Molecular Biology",1,Physics
 T10726,Career Development and Diversity,Applied Psychology,Psychology,1,Chemistry & Biochemistry
+T13607,Academic Publishing and Open Access,Library and Information Sciences,Social Sciences,1,Chemistry & Biochemistry
 T13297,History and advancements in chemistry,History and Philosophy of Science,Arts and Humanities,1,Chemistry & Biochemistry
+T10215,Semantic Web and Ontologies,Artificial Intelligence,Computer Science,1,Physics
 T12321,Insect Pheromone Research and Control,Insect Science,Agricultural and Biological Sciences,1,Physics
 T12065,Hippo pathway signaling and YAP/TAZ,Cell Biology,"Biochemistry, Genetics and Molecular Biology",1,Physics
 T10691,Retinal Development and Disorders,Ophthalmology,Medicine,1,Physics
@@ -407,30 +416,29 @@ T11512,Anomaly Detection Techniques and Applications,Artificial Intelligence,Com
 T11887,Quasicrystal Structures and Properties,Materials Chemistry,Materials Science,1,Physics
 T11575,Nonlinear Photonic Systems,Statistical and Nonlinear Physics,Physics and Astronomy,1,Physics
 T11766,Iron-based superconductors research,"Electronic, Optical and Magnetic Materials",Materials Science,1,Physics
-T12504,Mathematics and Applications,Geometry and Topology,Mathematics,1,Physics
 T10165,Classical Antiquity Studies,Classics,Arts and Humanities,1,Physics
+T11262,Quantum Mechanics and Non-Hermitian Physics,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,1,Physics
 T10258,Philosophy and Theoretical Science,Philosophy,Arts and Humanities,1,Physics
 T14092,"Ethics, Aesthetics, and Art",Philosophy,Arts and Humanities,1,Physics
 T12559,French Literature and Critical Theory,Literature and Literary Theory,Arts and Humanities,1,Physics
 T11137,Historical Philosophy and Science,History and Philosophy of Science,Arts and Humanities,1,Physics
 T13545,Philosophical and Theoretical Analysis,Philosophy,Arts and Humanities,1,Physics
+T13150,Study and Philosophy of Religion,Philosophy,Arts and Humanities,1,Physics
 T13061,Literacy and Educational Practices,Education,Social Sciences,1,Physics
 T13133,Architecture and Art History Studies,Visual Arts and Performing Arts,Arts and Humanities,1,Physics
-T10297,Philosophical Ethics and Theory,Philosophy,Arts and Humanities,1,Physics
 T10427,Visual perception and processing mechanisms,Cognitive Neuroscience,Neuroscience,1,Physics
 T12444,"Art, Politics, and Modernism",Visual Arts and Performing Arts,Arts and Humanities,1,Physics
 T14322,"Art, Aesthetics, and Perception",Visual Arts and Performing Arts,Arts and Humanities,1,Physics
-T13150,Study and Philosophy of Religion,Philosophy,Arts and Humanities,1,Physics
-T13005,Religious Studies and Spiritual Practices,Religious studies,Arts and Humanities,1,Physics
-T12261,Statistical Mechanics and Entropy,Statistical and Nonlinear Physics,Physics and Astronomy,1,Physics
 T12250,Experimental and Theoretical Physics Studies,Education,Social Sciences,1,Physics
 T12586,"Folklore, Mythology, and Literature Studies",Literature and Literary Theory,Arts and Humanities,1,Physics
 T11893,German Literature and Culture Studies,Literature and Literary Theory,Arts and Humanities,1,Physics
+T13005,Religious Studies and Spiritual Practices,Religious studies,Arts and Humanities,1,Physics
+T11073,Metal Extraction and Bioleaching,Metals and Alloys,Materials Science,1,Chemistry & Biochemistry
 T10032,Marine Plankton and Biogeochemistry,Oceanography,Earth and Planetary Sciences,1,Chemistry & Biochemistry
+T11740,Geochemistry and Elemental Analysis,Geochemistry and Petrology,Earth and Planetary Sciences,1,Chemistry & Biochemistry
 T11340,Marine Sponges and Natural Products,Biotechnology,"Biochemistry, Genetics and Molecular Biology",1,Chemistry & Biochemistry
 T11985,Marine Toxins and Detection Methods,Environmental Chemistry,Environmental Science,1,Chemistry & Biochemistry
 T11818,Nicotinic Acetylcholine Receptors Study,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",1,Chemistry & Biochemistry
-T10724,Ion Transport and Channel Regulation,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",1,Chemistry & Biochemistry
 T12561,bioluminescence and chemiluminescence research,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",1,Chemistry & Biochemistry
 T11025,Nonlinear Optical Crystals and Chromophores,"Electronic, Optical and Magnetic Materials",Materials Science,1,Chemistry & Biochemistry
 T14311,Electrical and Electromagnetic Research,Electrical and Electronic Engineering,Engineering,1,Chemistry & Biochemistry
@@ -440,7 +448,9 @@ T13115,Axial and Atropisomeric Chirality Synthesis,Organic Chemistry,Chemistry,1
 T13489,Synthesis of β-Lactam Compounds,Organic Chemistry,Chemistry,1,Chemistry & Biochemistry
 T10303,Photosynthetic Processes and Mechanisms,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",1,Chemistry & Biochemistry
 T13012,Coenzyme Q10 studies and effects,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",1,Chemistry & Biochemistry
+T11931,Organoselenium and organotellurium chemistry,Organic Chemistry,Chemistry,1,Chemistry & Biochemistry
 T13239,Phosphorus compounds and reactions,Organic Chemistry,Chemistry,1,Chemistry & Biochemistry
+T11748,Organophosphorus compounds synthesis,Organic Chemistry,Chemistry,1,Chemistry & Biochemistry
 T10908,Analytical Chemistry and Chromatography,Analytical Chemistry,Chemistry,1,Chemistry & Biochemistry
 T10526,HIV/AIDS drug development and treatment,Infectious Diseases,Medicine,1,Chemistry & Biochemistry
 T12646,Inorganic Fluorides and Related Compounds,Inorganic Chemistry,Chemistry,1,Chemistry & Biochemistry
@@ -453,8 +463,8 @@ T10197,Membrane Separation Technologies,Water Science and Technology,Environment
 T10816,Cerebrovascular and Carotid Artery Diseases,Cardiology and Cardiovascular Medicine,Medicine,1,Chemistry & Biochemistry
 T10831,Cell Adhesion Molecules Research,Immunology and Allergy,Medicine,1,Chemistry & Biochemistry
 T11155,Toxoplasma gondii Research Studies,Parasitology,Immunology and Microbiology,1,Chemistry & Biochemistry
-T11937,Research Data Management Practices,Information Systems,Computer Science,1,Chemistry & Biochemistry
 T10882,Cardiomyopathy and Myosin Studies,Cardiology and Cardiovascular Medicine,Medicine,1,Chemistry & Biochemistry
+T10755,HER2/EGFR in Cancer Research,Oncology,Medicine,1,Chemistry & Biochemistry
 T11078,Inflammasome and immune disorders,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",1,Chemistry & Biochemistry
 T10938,Phase Change Materials Research,Mechanical Engineering,Engineering,1,Chemistry & Biochemistry
 T11802,Chemical Looping and Thermochemical Processes,Fuel Technology,Energy,1,Chemistry & Biochemistry
@@ -464,7 +474,6 @@ T11975,Evolutionary Algorithms and Applications,Artificial Intelligence,Computer
 T11966,Silk-based biomaterials and applications,Biomaterials,Materials Science,1,Chemistry & Biochemistry
 T12841,Echinoderm biology and ecology,Aquatic Science,Agricultural and Biological Sciences,1,Chemistry & Biochemistry
 T11074,Helminth infection and control,Parasitology,Immunology and Microbiology,1,Chemistry & Biochemistry
-T10643,Marine and coastal plant biology,Oceanography,Earth and Planetary Sciences,1,Chemistry & Biochemistry
 T12097,Aquatic Invertebrate Ecology and Behavior,Ecology,Environmental Science,1,Chemistry & Biochemistry
 T11088,Marine Bivalve and Aquaculture Studies,Aquatic Science,Agricultural and Biological Sciences,1,Chemistry & Biochemistry
 T12110,Bone and Dental Protein Studies,Biochemistry,"Biochemistry, Genetics and Molecular Biology",1,Chemistry & Biochemistry
@@ -492,6 +501,7 @@ T10481,Computer Graphics and Visualization Techniques,Computer Graphics and Comp
 T11516,Visual and Cognitive Learning Processes,Experimental and Cognitive Psychology,Psychology,1,Chemistry & Biochemistry
 T10269,Epigenetics and DNA Methylation,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",1,Chemistry & Biochemistry
 T10211,Computational Drug Discovery Methods,Drug Discovery,"Pharmacology, Toxicology and Pharmaceutics",1,Chemistry & Biochemistry
+T13074,Global Financial Regulation and Crises,Finance,"Economics, Econometrics and Finance",1,Chemistry & Biochemistry
 T10375,Pharmacogenetics and Drug Metabolism,Pharmacology,"Pharmacology, Toxicology and Pharmaceutics",1,Chemistry & Biochemistry
 T10072,Science Education and Pedagogy,Education,Social Sciences,1,Chemistry & Biochemistry
 T10878,CRISPR and Genetic Engineering,Molecular Biology,"Biochemistry, Genetics and Molecular Biology",1,Chemistry & Biochemistry
@@ -518,7 +528,6 @@ T11877,Iron oxide chemistry and applications,Materials Chemistry,Materials Scien
 T12466,Near-Field Optical Microscopy,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,1,Chemistry & Biochemistry
 T11240,Luminescence and Fluorescent Materials,Materials Chemistry,Materials Science,1,Chemistry & Biochemistry
 T11169,Silicon Nanostructures and Photoluminescence,Materials Chemistry,Materials Science,1,Chemistry & Biochemistry
-T10464,Crystal structures of chemical compounds,Inorganic Chemistry,Chemistry,1,Chemistry & Biochemistry
 T11351,Catalysis and Hydrodesulfurization Studies,Catalysis,Chemical Engineering,1,Chemistry & Biochemistry
 T10819,Mercury impact and mitigation studies,"Health, Toxicology and Mutagenesis",Environmental Science,1,Chemistry & Biochemistry
 T10179,Supercapacitor Materials and Fabrication,"Electronic, Optical and Magnetic Materials",Materials Science,1,Chemistry & Biochemistry

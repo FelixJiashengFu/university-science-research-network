@@ -15,19 +15,19 @@ A5002562516,A5055781785,Nick Hunter-Jones,Andreas Karch,2,0
 A5002921072,A5024260804,Lisa Piccirillo,Anthony Conway,1,0
 A5005044274,A5052628663,J. Thomas Brenna,Jennifer Brodbelt,1,0
 A5005194674,A5066116626,Mihai Sirbu,Thaleia Zariphopoulou,1,0
-A5005194674,A5088025648,Mihai Sirbu,Gordan Zitkovic,2,0
-A5006472430,A5012936916,Hsin-Yu Chen,Aaron Zimmerman,3,71
+A5005194674,A5088025648,Mihai Sirbu,Gordan Zitkovic,1,0
+A5006472430,A5012936916,Hsin-Yu Chen,Aaron Zimmerman,3,74
 A5006472430,A5023436116,Hsin-Yu Chen,Richard Matzner,1,0
 A5006472430,A5031917542,Hsin-Yu Chen,Kimberly Boddy,0,1
 A5006472430,A5057049811,Hsin-Yu Chen,Pablo Laguna,0,5
-A5006472430,A5087677610,Hsin-Yu Chen,Deirdre Shoemaker,0,84
+A5006472430,A5087677610,Hsin-Yu Chen,Deirdre Shoemaker,0,80
 A5007275011,A5014752121,Michael Marder,Mark Raizen,1,0
 A5007275011,A5073866517,Michael Marder,Chih-Kang (Ken) Shih,1,0
 A5008066087,A5052239059,Matias Delgadino,Maria Pia Gualdani,1,0
 A5008066087,A5070174582,Matias Delgadino,Francesco Maggi,2,0
 A5009859082,A5017929585,Michael Aubrey,Michael Rose,1,0
 A5009886964,A5031917542,Nicholas Galitzki,Kimberly Boddy,0,4
-A5009886964,A5039320034,Nicholas Galitzki,Katherine Freese,0,7
+A5009886964,A5039320034,Nicholas Galitzki,Katherine Freese,0,8
 A5010047183,A5078096234,José Alvarado,Carlos Baiz,1,0
 A5011169616,A5044743646,Sean Keel,Lorenzo Sadun,1,0
 A5011169616,A5057850936,Sean Keel,Bernd Siebert,1,0
@@ -37,13 +37,13 @@ A5012425578,A5100661754,Vernita Gordon,Yi Lu,1,0
 A5012936916,A5023436116,Aaron Zimmerman,Richard Matzner,2,0
 A5012936916,A5039320034,Aaron Zimmerman,Katherine Freese,2,0
 A5012936916,A5050505193,Aaron Zimmerman,Digvijay (Jay) Wadekar,1,0
-A5012936916,A5087677610,Aaron Zimmerman,Deirdre Shoemaker,3,46
+A5012936916,A5087677610,Aaron Zimmerman,Deirdre Shoemaker,3,47
 A5014752121,A5021453208,Mark Raizen,Ernst-Ludwig Florin,1,0
 A5014752121,A5050572384,Mark Raizen,Lauren Webb,1,0
 A5014752121,A5084550902,Mark Raizen,Daniel Heinzen,7,0
 A5015417245,A5047676104,Zachariah Page,Graeme Henkelman,2,0
 A5015417245,A5069958200,Zachariah Page,Simon Humphrey,2,0
-A5015417245,A5086540870,Zachariah Page,Sean Roberts,12,0
+A5015417245,A5086540870,Zachariah Page,Sean Roberts,11,0
 A5015417245,A5100661754,Zachariah Page,Yi Lu,2,0
 A5016935465,A5022064172,Maxim Tsoi,Allan MacDonald,3,0
 A5016935465,A5080915325,Maxim Tsoi,Alexander Demkov,7,0
@@ -51,7 +51,7 @@ A5016935465,A5100707516,Maxim Tsoi,Xiaoqin (Elaine) Li,7,0
 A5017929585,A5047676104,Michael Rose,Graeme Henkelman,1,0
 A5017929585,A5053697725,Michael Rose,Kami Hull,1,0
 A5017929585,A5086540870,Michael Rose,Sean Roberts,5,0
-A5022064172,A5023788522,Allan MacDonald,Keji Lai,5,0
+A5022064172,A5023788522,Allan MacDonald,Keji Lai,6,0
 A5022064172,A5047676104,Allan MacDonald,Graeme Henkelman,1,0
 A5022064172,A5062146876,Allan MacDonald,Feliciano Giustino,2,0
 A5022064172,A5073866517,Allan MacDonald,Chih-Kang (Ken) Shih,24,0
@@ -68,7 +68,7 @@ A5023788522,A5100707516,Keji Lai,Xiaoqin (Elaine) Li,15,0
 A5024260804,A5066353838,Anthony Conway,Maggie Miller,1,0
 A5024260804,A5073468168,Anthony Conway,Irving Dai,1,0
 A5027832603,A5053697725,Cassandra Callmann,Kami Hull,1,0
-A5029755238,A5107899687,Deepa Thomas,Christina Markert,0,635
+A5029755238,A5107899687,Deepa Thomas,Christina Markert,0,599
 A5031917542,A5039320034,Kimberly Boddy,Katherine Freese,2,0
 A5032328778,A5047676104,Emily Que,Graeme Henkelman,1,0
 A5032328778,A5069958200,Emily Que,Simon Humphrey,1,0
@@ -82,6 +82,7 @@ A5036725653,A5058605984,Devarajan Thirumalai,Dmitrii Makarov,2,0
 A5037012854,A5037928713,Bjorn Manuel Hegelich,Todd Ditmire,39,0
 A5037012854,A5064579156,Bjorn Manuel Hegelich,Michael Downer,6,0
 A5037418435,A5047676104,Hang Ren,Graeme Henkelman,1,0
+A5037418435,A5065207206,Hang Ren,Jason Shear,1,0
 A5037418435,A5069958200,Hang Ren,Simon Humphrey,1,0
 A5037418435,A5078096234,Hang Ren,Carlos Baiz,3,0
 A5037928713,A5064579156,Todd Ditmire,Michael Downer,36,0
@@ -105,8 +106,8 @@ A5048685691,A5077239223,Willy Fischler,Elena Caceres,1,0
 A5049269282,A5054319884,Can Kilic,Jacques Distler,1,0
 A5049269282,A5085290420,Can Kilic,Timothy Andeen,0,2
 A5049445800,A5073866517,Mit Naik,Chih-Kang (Ken) Shih,3,0
-A5049445800,A5076118690,Mit Naik,James Chelikowsky,4,0
-A5049445800,A5100707516,Mit Naik,Xiaoqin (Elaine) Li,1,0
+A5049445800,A5076118690,Mit Naik,James Chelikowsky,3,0
+A5049445800,A5100707516,Mit Naik,Xiaoqin (Elaine) Li,2,0
 A5050572384,A5052628663,Lauren Webb,Jennifer Brodbelt,2,0
 A5050572384,A5077612584,Lauren Webb,Robert Newberry,1,0
 A5050572384,A5078096234,Lauren Webb,Carlos Baiz,1,0
@@ -124,7 +125,7 @@ A5052628663,A5100661754,Jennifer Brodbelt,Yi Lu,1,0
 A5053697725,A5066428999,Kami Hull,Eric Anslyn,1,0
 A5054319884,A5055781785,Jacques Distler,Andreas Karch,5,0
 A5055989647,A5066428999,Stephen Martin,Eric Anslyn,1,0
-A5057049811,A5087677610,Pablo Laguna,Deirdre Shoemaker,62,0
+A5057049811,A5087677610,Pablo Laguna,Deirdre Shoemaker,63,0
 A5058605984,A5066428999,Dmitrii Makarov,Eric Anslyn,3,0
 A5058605984,A5077679004,Dmitrii Makarov,David Vanden Bout,1,0
 A5062146876,A5073866517,Feliciano Giustino,Chih-Kang (Ken) Shih,6,0
@@ -133,7 +134,7 @@ A5062311433,A5089783459,Yi-Chih Lin,Michael Marty,1,0
 A5064579156,A5080915325,Michael Downer,Alexander Demkov,4,0
 A5065207206,A5066428999,Jason Shear,Eric Anslyn,14,0
 A5065207206,A5077679004,Jason Shear,David Vanden Bout,2,0
-A5066116626,A5088025648,Thaleia Zariphopoulou,Gordan Zitkovic,3,0
+A5066116626,A5088025648,Thaleia Zariphopoulou,Gordan Zitkovic,2,0
 A5066353838,A5073468168,Maggie Miller,Irving Dai,2,0
 A5066428999,A5077612584,Eric Anslyn,Robert Newberry,1,0
 A5066428999,A5077679004,Eric Anslyn,David Vanden Bout,1,0
@@ -150,8 +151,8 @@ A5078096234,A5086540870,Carlos Baiz,Sean Roberts,3,0
 A5079067984,A5100707516,Edoardo Baldini,Xiaoqin (Elaine) Li,7,0
 A5083192440,A5083356274,Richard Fitzpatrick,Anna Tenerani,1,0
 A5083192440,A5105369063,Richard Fitzpatrick,Kenneth Gentle,0,2
-A5085290420,A5107771257,Timothy Andeen,Peter Onyisi,0,1512
+A5085290420,A5107771257,Timothy Andeen,Peter Onyisi,0,1515
 A5087543049,A5102006068,Irene Gamba,Natasa Pavlovic,4,0
 A5088025648,A5090322626,Gordan Zitkovic,Thibaud Taillefumier,1,0
-A5100599756,A5102006068,Thomas Chen,Natasa Pavlovic,15,0
+A5100599756,A5102006068,Thomas Chen,Natasa Pavlovic,18,0
 A5108397658,A5109921511,Yen-Hsi Tsai,Bjorn Engquist,20,0

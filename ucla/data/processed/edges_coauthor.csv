@@ -1,11 +1,11 @@
 a,b,a_name,b_name,shared_works,large_collab_works
-A5000151397,A5002659036,Anastassia N. Alexandrova,Justin R. Caram,19,0
+A5000151397,A5002659036,Anastassia N. Alexandrova,Justin R. Caram,20,0
 A5000151397,A5003604479,Anastassia N. Alexandrova,Christopher Gutiérrez,1,0
-A5000151397,A5010733636,Anastassia N. Alexandrova,Eric Hudson,20,0
-A5000151397,A5013993870,Anastassia N. Alexandrova,Paul S. Weiss,4,0
-A5000151397,A5014512253,Anastassia N. Alexandrova,Wes Campbell,16,0
+A5000151397,A5010733636,Anastassia N. Alexandrova,Eric Hudson,21,0
+A5000151397,A5013993870,Anastassia N. Alexandrova,Paul S. Weiss,5,0
+A5000151397,A5014512253,Anastassia N. Alexandrova,Wes Campbell,17,0
 A5000151397,A5019924793,Anastassia N. Alexandrova,Xiangfeng Duan,5,0
-A5000151397,A5025258970,Anastassia N. Alexandrova,Philippe Sautet,35,0
+A5000151397,A5025258970,Anastassia N. Alexandrova,Philippe Sautet,36,0
 A5000151397,A5029282916,Anastassia N. Alexandrova,Paula L. Diaconescu,5,0
 A5000151397,A5035180870,Anastassia N. Alexandrova,Heather D. Maynard,1,0
 A5000151397,A5037354262,Anastassia N. Alexandrova,Hannah S. Shafaat,1,0
@@ -27,15 +27,15 @@ A5000151397,A5084238607,Anastassia N. Alexandrova,Abby Kavner,2,0
 A5000151397,A5084906314,Anastassia N. Alexandrova,Alexander M. Spokoyny,4,0
 A5000151397,A5088607319,Anastassia N. Alexandrova,Ni Ni,2,0
 A5000151397,A5100412219,Anastassia N. Alexandrova,Chong Liu,3,0
-A5002659036,A5010733636,Justin R. Caram,Eric Hudson,12,0
+A5002659036,A5010733636,Justin R. Caram,Eric Hudson,13,0
 A5002659036,A5013993870,Justin R. Caram,Paul S. Weiss,4,0
-A5002659036,A5014512253,Justin R. Caram,Wes Campbell,18,0
+A5002659036,A5014512253,Justin R. Caram,Wes Campbell,19,0
 A5002659036,A5019924793,Justin R. Caram,Xiangfeng Duan,3,0
 A5002659036,A5029282916,Justin R. Caram,Paula L. Diaconescu,4,0
 A5002659036,A5033482315,Justin R. Caram,Thomas Fay,1,0
 A5002659036,A5041318946,Justin R. Caram,Yu Huang,3,0
-A5002659036,A5050914270,Justin R. Caram,Ellen M. Sletten,23,0
-A5002659036,A5064071670,Justin R. Caram,Daniel Neuhauser,19,0
+A5002659036,A5050914270,Justin R. Caram,Ellen M. Sletten,18,0
+A5002659036,A5064071670,Justin R. Caram,Daniel Neuhauser,16,0
 A5002659036,A5070479287,Justin R. Caram,Miguel A. Garcia-Garibay,1,0
 A5002659036,A5073783192,Justin R. Caram,Arlene A. Russell,1,0
 A5002659036,A5084906314,Justin R. Caram,Alexander M. Spokoyny,4,0
@@ -53,12 +53,13 @@ A5003299197,A5042178740,Joseph A. Loo,Kendall N. Houk,2,0
 A5003299197,A5045784662,Joseph A. Loo,Jeffrey I. Zink,1,0
 A5003299197,A5049057337,Joseph A. Loo,Guillaume F. Chanfreau,1,0
 A5003299197,A5053230113,Joseph A. Loo,Catherine F. Clarke,7,0
+A5003299197,A5058938189,Joseph A. Loo,Anne M. Andrews,1,0
 A5003299197,A5064589097,Joseph A. Loo,Michael E. Jung,2,0
 A5003299197,A5071894158,Joseph A. Loo,Anne Hong-Hermesdorf,1,0
-A5003299197,A5080439570,Joseph A. Loo,David S. Eisenberg,4,0
+A5003299197,A5080439570,Joseph A. Loo,David S. Eisenberg,3,0
 A5003299197,A5084906314,Joseph A. Loo,Alexander M. Spokoyny,3,0
 A5003299197,A5086448413,Joseph A. Loo,Yi Tang,3,0
-A5003299197,A5089285304,Joseph A. Loo,James K. Gimzewski,2,0
+A5003299197,A5089285304,Joseph A. Loo,James K. Gimzewski,1,0
 A5003299197,A5090650225,Joseph A. Loo,Steven G. Clarke,6,0
 A5003299197,A5110229913,Joseph A. Loo,Carla M. Koehler,4,0
 A5003299197,A5112367414,Joseph A. Loo,Jose A. Rodriguez,11,0
@@ -75,7 +76,7 @@ A5005006946,A5038942712,Stuart J. Conway,Osvaldo Gutierrez,2,0
 A5005006946,A5042178740,Stuart J. Conway,Kendall N. Houk,1,0
 A5005006946,A5064589097,Stuart J. Conway,Michael E. Jung,1,0
 A5005006946,A5091765956,Stuart J. Conway,Neil K. Garg,1,0
-A5005967684,A5032184271,Irene A. Chen,Timothy J. Deming,2,0
+A5005967684,A5032184271,Irene A. Chen,Timothy J. Deming,3,0
 A5005967684,A5035180870,Irene A. Chen,Heather D. Maynard,2,0
 A5005967684,A5077633918,Irene A. Chen,Abigail Doyle,1,0
 A5005967684,A5086448413,Irene A. Chen,Yi Tang,1,0
@@ -94,10 +95,10 @@ A5007715260,A5112367414,Robert T. Clubb,Jose A. Rodriguez,3,0
 A5007840528,A5025405218,Smadar Naoz,Alexander Kusenko,1,0
 A5007840528,A5034092560,Smadar Naoz,Tommaso Treu,1,0
 A5007840528,A5042697607,Smadar Naoz,Erik Petigura,4,0
-A5007840528,A5054273812,Smadar Naoz,Tuan Do,19,0
+A5007840528,A5054273812,Smadar Naoz,Tuan Do,20,0
 A5007840528,A5070588335,Smadar Naoz,Steven Furlanetto,1,0
 A5007840528,A5075633773,Smadar Naoz,Alice Shapley,1,0
-A5007840528,A5077199483,Smadar Naoz,Andrea Ghez,23,0
+A5007840528,A5077199483,Smadar Naoz,Andrea Ghez,24,0
 A5007840528,A5091187621,Smadar Naoz,Michael Fitzgerald,1,0
 A5007840528,A5109885515,Smadar Naoz,Brad Hansen,1,0
 A5008450717,A5039075754,Jorge Z. Torres,Ohyun Kwon,1,0
@@ -106,24 +107,24 @@ A5008450717,A5064589097,Jorge Z. Torres,Michael E. Jung,2,0
 A5008450717,A5090650225,Jorge Z. Torres,Steven G. Clarke,1,0
 A5008450717,A5112367414,Jorge Z. Torres,Jose A. Rodriguez,1,0
 A5009846500,A5088197691,Ryan Thorngren,Thomas Dumitrescu,2,0
-A5010733636,A5014512253,Eric Hudson,Wes Campbell,52,0
+A5010733636,A5014512253,Eric Hudson,Wes Campbell,54,0
 A5010733636,A5027067699,Eric Hudson,Paul Hamilton,4,0
 A5010733636,A5070479287,Eric Hudson,Miguel A. Garcia-Garibay,2,0
 A5010733636,A5081037967,Eric Hudson,David Saltzberg,1,0
 A5012309828,A5085505149,Sorin Popa,Dimitri Shlyakhtenko,5,0
 A5013484038,A5019924793,Jianwei Miao,Xiangfeng Duan,2,0
-A5013484038,A5025258970,Jianwei Miao,Philippe Sautet,3,0
+A5013484038,A5025258970,Jianwei Miao,Philippe Sautet,2,0
 A5013484038,A5026316337,Jianwei Miao,Anshul Kogar,1,0
 A5013484038,A5029107288,Jianwei Miao,Yaroslav Tserkovnyak,5,0
 A5013484038,A5041318946,Jianwei Miao,Yu Huang,11,0
-A5013484038,A5043665562,Jianwei Miao,B.C. Regan,6,0
+A5013484038,A5043665562,Jianwei Miao,B.C. Regan,7,0
 A5013484038,A5063333988,Jianwei Miao,James Rosenzweig,2,0
 A5013484038,A5074139970,Jianwei Miao,Thomas G. Mason,2,0
 A5013484038,A5080023418,Jianwei Miao,Prineha Narang,6,0
 A5013484038,A5089032950,Jianwei Miao,Pietro Musumeci,1,0
-A5013484038,A5112367414,Jianwei Miao,Jose A. Rodriguez,16,0
+A5013484038,A5112367414,Jianwei Miao,Jose A. Rodriguez,15,0
 A5013692648,A5070852405,Huan Huang,Zhongbo Kang,0,1
-A5013993870,A5019924793,Paul S. Weiss,Xiangfeng Duan,3,1
+A5013993870,A5019924793,Paul S. Weiss,Xiangfeng Duan,4,1
 A5013993870,A5025258970,Paul S. Weiss,Philippe Sautet,1,0
 A5013993870,A5033482315,Paul S. Weiss,Thomas Fay,1,0
 A5013993870,A5041318946,Paul S. Weiss,Yu Huang,2,1
@@ -139,7 +140,7 @@ A5013993870,A5080023418,Paul S. Weiss,Prineha Narang,1,0
 A5013993870,A5084906314,Paul S. Weiss,Alexander M. Spokoyny,3,1
 A5013993870,A5090707978,Paul S. Weiss,Andrea Bertozzi,5,0
 A5013993870,A5100412219,Paul S. Weiss,Chong Liu,1,0
-A5014300395,A5025405218,Graciela Gelmini,Alexander Kusenko,10,34
+A5014300395,A5025405218,Graciela Gelmini,Alexander Kusenko,10,35
 A5014300395,A5064876655,Graciela Gelmini,Alvine Kamaha,2,0
 A5014300395,A5074789353,Graciela Gelmini,Katsushi Arisaka,1,18
 A5014512253,A5027067699,Wes Campbell,Paul Hamilton,9,0
@@ -158,7 +159,7 @@ A5019845421,A5049057337,Juli Feigon,Guillaume F. Chanfreau,7,0
 A5019845421,A5064071670,Juli Feigon,Daniel Neuhauser,2,0
 A5019845421,A5080439570,Juli Feigon,David S. Eisenberg,4,0
 A5019924793,A5025258970,Xiangfeng Duan,Philippe Sautet,10,0
-A5019924793,A5041318946,Xiangfeng Duan,Yu Huang,254,1
+A5019924793,A5041318946,Xiangfeng Duan,Yu Huang,263,1
 A5019924793,A5045784662,Xiangfeng Duan,Jeffrey I. Zink,3,0
 A5019924793,A5053257237,Xiangfeng Duan,Richard B. Kaner,7,0
 A5019924793,A5057931368,Xiangfeng Duan,Yves F. Rubin,1,0
@@ -176,7 +177,7 @@ A5024153474,A5058684689,Deanna Needell,Mason Porter,2,0
 A5024153474,A5072280192,Deanna Needell,Guido Montufar,3,0
 A5024153474,A5086926394,Deanna Needell,Hayden Schaeffer,1,0
 A5024153474,A5090707978,Deanna Needell,Andrea Bertozzi,1,0
-A5025258970,A5041318946,Philippe Sautet,Yu Huang,11,0
+A5025258970,A5041318946,Philippe Sautet,Yu Huang,12,0
 A5025258970,A5053257237,Philippe Sautet,Richard B. Kaner,1,0
 A5025258970,A5062017340,Philippe Sautet,Sarah H. Tolbert,4,0
 A5025258970,A5089285304,Philippe Sautet,James K. Gimzewski,1,0
@@ -191,7 +192,7 @@ A5026316337,A5084390984,Anshul Kogar,Rahul Roy,1,0
 A5026316337,A5088607319,Anshul Kogar,Ni Ni,1,0
 A5026316337,A5089032950,Anshul Kogar,Pietro Musumeci,3,0
 A5027157326,A5037354262,Soumitra Athavale,Hannah S. Shafaat,1,0
-A5027157326,A5042178740,Soumitra Athavale,Kendall N. Houk,7,0
+A5027157326,A5042178740,Soumitra Athavale,Kendall N. Houk,6,0
 A5029003397,A5038398169,Margot E. Quinlan,Emil Reisler,3,0
 A5029003397,A5049057337,Margot E. Quinlan,Guillaume F. Chanfreau,1,0
 A5029003397,A5074139970,Margot E. Quinlan,Thomas G. Mason,1,0
@@ -219,12 +220,12 @@ A5032184271,A5074139970,Timothy J. Deming,Thomas G. Mason,2,0
 A5032184271,A5078191755,Timothy J. Deming,Gerard C. L. Wong,5,0
 A5033303405,A5042178740,Patrick G. Harran,Kendall N. Houk,6,0
 A5033303405,A5080439570,Patrick G. Harran,David S. Eisenberg,2,0
-A5034092560,A5054273812,Tommaso Treu,Tuan Do,9,0
-A5034092560,A5054403413,Tommaso Treu,Matthew Malkan,93,0
+A5034092560,A5054273812,Tommaso Treu,Tuan Do,10,0
+A5034092560,A5054403413,Tommaso Treu,Matthew Malkan,98,1
 A5034092560,A5075633773,Tommaso Treu,Alice Shapley,8,1
-A5034092560,A5077199483,Tommaso Treu,Andrea Ghez,9,0
+A5034092560,A5077199483,Tommaso Treu,Andrea Ghez,10,0
 A5034092560,A5091187621,Tommaso Treu,Michael Fitzgerald,3,0
-A5034092560,A5102781759,Tommaso Treu,James Larkin,4,0
+A5034092560,A5102781759,Tommaso Treu,James Larkin,5,0
 A5035180870,A5042178740,Heather D. Maynard,Kendall N. Houk,8,0
 A5035180870,A5077633918,Heather D. Maynard,Abigail Doyle,1,0
 A5035180870,A5084906314,Heather D. Maynard,Alexander M. Spokoyny,15,0
@@ -233,7 +234,7 @@ A5035180870,A5091765956,Heather D. Maynard,Neil K. Garg,1,0
 A5035180870,A5112367414,Heather D. Maynard,Jose A. Rodriguez,1,0
 A5036521836,A5074789353,Rene Ong,Katsushi Arisaka,1,0
 A5036521836,A5081037967,Rene Ong,David Saltzberg,1,0
-A5036521836,A5111479914,Rene Ong,Vladimir Vassiliev,99,47
+A5036521836,A5111479914,Rene Ong,Vladimir Vassiliev,97,47
 A5036765576,A5054482716,Eric D'Hoker,Michael Gutperle,23,0
 A5036765576,A5088197691,Eric D'Hoker,Thomas Dumitrescu,3,0
 A5036765576,A5111440255,Eric D'Hoker,Per Kraus,11,0
@@ -291,13 +292,13 @@ A5042697607,A5109885515,Erik Petigura,Brad Hansen,9,0
 A5043665562,A5053257237,B.C. Regan,Richard B. Kaner,3,0
 A5043665562,A5089285304,B.C. Regan,James K. Gimzewski,1,0
 A5044054259,A5045784662,Benjamin J. Schwartz,Jeffrey I. Zink,2,0
-A5044054259,A5057931368,Benjamin J. Schwartz,Yves F. Rubin,12,0
-A5044054259,A5059800254,Benjamin J. Schwartz,Eric Wu,10,0
-A5044054259,A5062017340,Benjamin J. Schwartz,Sarah H. Tolbert,48,0
+A5044054259,A5057931368,Benjamin J. Schwartz,Yves F. Rubin,13,0
+A5044054259,A5059800254,Benjamin J. Schwartz,Eric Wu,11,0
+A5044054259,A5062017340,Benjamin J. Schwartz,Sarah H. Tolbert,49,0
 A5044054259,A5064071670,Benjamin J. Schwartz,Daniel Neuhauser,2,0
 A5044054259,A5070479287,Benjamin J. Schwartz,Miguel A. Garcia-Garibay,1,0
 A5044054259,A5074139970,Benjamin J. Schwartz,Thomas G. Mason,2,0
-A5044054259,A5084906314,Benjamin J. Schwartz,Alexander M. Spokoyny,7,0
+A5044054259,A5084906314,Benjamin J. Schwartz,Alexander M. Spokoyny,8,0
 A5044054259,A5091765956,Benjamin J. Schwartz,Neil K. Garg,1,0
 A5044310323,A5062453288,Tom Chou,Shenshen Wang,1,0
 A5044310323,A5078191755,Tom Chou,Gerard C. L. Wong,1,0
@@ -308,7 +309,7 @@ A5045784662,A5050914270,Jeffrey I. Zink,Ellen M. Sletten,3,0
 A5045784662,A5053257237,Jeffrey I. Zink,Richard B. Kaner,3,0
 A5045784662,A5058938189,Jeffrey I. Zink,Anne M. Andrews,1,0
 A5045784662,A5062017340,Jeffrey I. Zink,Sarah H. Tolbert,1,0
-A5045784662,A5064071670,Jeffrey I. Zink,Daniel Neuhauser,6,0
+A5045784662,A5064071670,Jeffrey I. Zink,Daniel Neuhauser,5,0
 A5045784662,A5064589097,Jeffrey I. Zink,Michael E. Jung,1,0
 A5045784662,A5084906314,Jeffrey I. Zink,Alexander M. Spokoyny,1,0
 A5045784662,A5112367414,Jeffrey I. Zink,Jose A. Rodriguez,1,0
@@ -316,15 +317,15 @@ A5047025522,A5073783192,Maher M. Henary,Arlene A. Russell,1,0
 A5049057337,A5053230113,Guillaume F. Chanfreau,Catherine F. Clarke,1,0
 A5049057337,A5090650225,Guillaume F. Chanfreau,Steven G. Clarke,6,0
 A5049057337,A5110229913,Guillaume F. Chanfreau,Carla M. Koehler,2,0
-A5050914270,A5064071670,Ellen M. Sletten,Daniel Neuhauser,6,0
+A5050914270,A5064071670,Ellen M. Sletten,Daniel Neuhauser,4,0
 A5050914270,A5084906314,Ellen M. Sletten,Alexander M. Spokoyny,3,0
 A5050914270,A5100412219,Ellen M. Sletten,Chong Liu,2,0
 A5051908963,A5062036780,Ernest Ryu,Wilfrid Gangbo,1,0
 A5051908963,A5090707978,Ernest Ryu,Andrea Bertozzi,1,0
 A5053230113,A5064589097,Catherine F. Clarke,Michael E. Jung,1,0
-A5053230113,A5090650225,Catherine F. Clarke,Steven G. Clarke,7,0
+A5053230113,A5090650225,Catherine F. Clarke,Steven G. Clarke,6,0
 A5053257237,A5057931368,Richard B. Kaner,Yves F. Rubin,6,0
-A5053257237,A5062017340,Richard B. Kaner,Sarah H. Tolbert,35,0
+A5053257237,A5062017340,Richard B. Kaner,Sarah H. Tolbert,36,0
 A5053257237,A5062745783,Richard B. Kaner,Karoly Holczer,18,0
 A5053257237,A5084238607,Richard B. Kaner,Abby Kavner,15,0
 A5053257237,A5084906314,Richard B. Kaner,Alexander M. Spokoyny,2,0
@@ -336,26 +337,28 @@ A5053925403,A5062745783,Louis S. Bouchard,Karoly Holczer,1,0
 A5053925403,A5103024871,Louis S. Bouchard,Hongwen Jiang,1,0
 A5054273812,A5054403413,Tuan Do,Matthew Malkan,2,0
 A5054273812,A5075633773,Tuan Do,Alice Shapley,3,0
-A5054273812,A5077199483,Tuan Do,Andrea Ghez,128,1
+A5054273812,A5077199483,Tuan Do,Andrea Ghez,132,1
 A5054273812,A5091187621,Tuan Do,Michael Fitzgerald,22,0
-A5054273812,A5102781759,Tuan Do,James Larkin,16,0
+A5054273812,A5102781759,Tuan Do,James Larkin,17,0
 A5054403413,A5070588335,Matthew Malkan,Steven Furlanetto,2,0
-A5054403413,A5075633773,Matthew Malkan,Alice Shapley,1,0
+A5054403413,A5075633773,Matthew Malkan,Alice Shapley,1,1
 A5054403413,A5077199483,Matthew Malkan,Andrea Ghez,1,0
 A5054403413,A5102781759,Matthew Malkan,James Larkin,1,0
-A5054482716,A5111440255,Michael Gutperle,Per Kraus,7,0
-A5057931368,A5062017340,Yves F. Rubin,Sarah H. Tolbert,14,0
+A5054482716,A5111440255,Michael Gutperle,Per Kraus,6,0
+A5057931368,A5059800254,Yves F. Rubin,Eric Wu,1,0
+A5057931368,A5062017340,Yves F. Rubin,Sarah H. Tolbert,15,0
 A5057931368,A5062745783,Yves F. Rubin,Karoly Holczer,2,0
 A5057931368,A5064071670,Yves F. Rubin,Daniel Neuhauser,1,0
 A5057931368,A5070479287,Yves F. Rubin,Miguel A. Garcia-Garibay,2,0
 A5057931368,A5074139970,Yves F. Rubin,Thomas G. Mason,2,0
+A5057931368,A5084906314,Yves F. Rubin,Alexander M. Spokoyny,1,0
 A5058684689,A5090707978,Mason Porter,Andrea Bertozzi,4,0
 A5058938189,A5062017340,Anne M. Andrews,Sarah H. Tolbert,1,0
 A5058938189,A5064589097,Anne M. Andrews,Michael E. Jung,1,0
 A5058938189,A5090707978,Anne M. Andrews,Andrea Bertozzi,2,0
 A5058938189,A5100412219,Anne M. Andrews,Chong Liu,1,0
-A5059800254,A5062017340,Eric Wu,Sarah H. Tolbert,6,0
-A5059800254,A5084906314,Eric Wu,Alexander M. Spokoyny,2,0
+A5059800254,A5062017340,Eric Wu,Sarah H. Tolbert,7,0
+A5059800254,A5084906314,Eric Wu,Alexander M. Spokoyny,3,0
 A5060401840,A5064071670,Shimon Weiss,Daniel Neuhauser,6,0
 A5060401840,A5064589097,Shimon Weiss,Michael E. Jung,2,0
 A5060401840,A5074789353,Shimon Weiss,Katsushi Arisaka,5,0
@@ -363,18 +366,19 @@ A5061061480,A5080023418,David Leibrandt,Prineha Narang,1,0
 A5062017340,A5064071670,Sarah H. Tolbert,Daniel Neuhauser,1,0
 A5062017340,A5074139970,Sarah H. Tolbert,Thomas G. Mason,2,0
 A5062017340,A5084238607,Sarah H. Tolbert,Abby Kavner,16,0
-A5062017340,A5084906314,Sarah H. Tolbert,Alexander M. Spokoyny,7,0
-A5062036780,A5066728260,Wilfrid Gangbo,Terence Tao,44,0
+A5062017340,A5084906314,Sarah H. Tolbert,Alexander M. Spokoyny,8,0
+A5062036780,A5066728260,Wilfrid Gangbo,Terence Tao,7,0
 A5062036780,A5085505149,Wilfrid Gangbo,Dimitri Shlyakhtenko,1,0
 A5062745783,A5103024871,Karoly Holczer,Hongwen Jiang,1,0
-A5063333988,A5089032950,James Rosenzweig,Pietro Musumeci,94,4
+A5063333988,A5089032950,James Rosenzweig,Pietro Musumeci,95,4
 A5064589097,A5086448413,Michael E. Jung,Yi Tang,2,0
 A5064589097,A5090650225,Michael E. Jung,Steven G. Clarke,3,0
 A5064779505,A5086926394,Luminita Vese,Hayden Schaeffer,5,0
 A5064779505,A5090707978,Luminita Vese,Andrea Bertozzi,2,0
-A5066623199,A5091187621,Pradip Gatkine,Michael Fitzgerald,28,0
+A5066623199,A5091187621,Pradip Gatkine,Michael Fitzgerald,29,0
 A5066728260,A5072058132,Terence Tao,Burt Totaro,1,0
 A5066728260,A5085505149,Terence Tao,Dimitri Shlyakhtenko,1,0
+A5066728260,A5090707978,Terence Tao,Andrea Bertozzi,1,0
 A5070479287,A5089373266,Miguel A. Garcia-Garibay,Stuart Brown,8,0
 A5070479287,A5091765956,Miguel A. Garcia-Garibay,Neil K. Garg,3,0
 A5070479287,A5112367414,Miguel A. Garcia-Garibay,Jose A. Rodriguez,5,0
@@ -385,7 +389,7 @@ A5074789353,A5081037967,Katsushi Arisaka,David Saltzberg,1,0
 A5074789353,A5107410715,Katsushi Arisaka,Michalis Bachtis,0,115
 A5075633773,A5077199483,Alice Shapley,Andrea Ghez,2,0
 A5075633773,A5091187621,Alice Shapley,Michael Fitzgerald,2,0
-A5075633773,A5102781759,Alice Shapley,James Larkin,3,0
+A5075633773,A5102781759,Alice Shapley,James Larkin,4,0
 A5077199483,A5091187621,Andrea Ghez,Michael Fitzgerald,14,0
 A5077199483,A5102781759,Andrea Ghez,James Larkin,7,0
 A5077633918,A5080023418,Abigail Doyle,Prineha Narang,1,0
@@ -393,17 +397,17 @@ A5077633918,A5086448413,Abigail Doyle,Yi Tang,1,0
 A5077633918,A5100412219,Abigail Doyle,Chong Liu,1,0
 A5077633918,A5112367414,Abigail Doyle,Jose A. Rodriguez,1,0
 A5078191755,A5100412219,Gerard C. L. Wong,Chong Liu,1,0
-A5080023418,A5088607319,Prineha Narang,Ni Ni,6,0
+A5080023418,A5088607319,Prineha Narang,Ni Ni,5,0
 A5080023418,A5090707978,Prineha Narang,Andrea Bertozzi,2,0
 A5080439570,A5090650225,David S. Eisenberg,Steven G. Clarke,3,0
 A5080439570,A5110229913,David S. Eisenberg,Carla M. Koehler,1,0
 A5080439570,A5112367414,David S. Eisenberg,Jose A. Rodriguez,23,0
 A5080939030,A5100412219,Martin-Louis Riu,Chong Liu,1,0
-A5081037967,A5107410715,David Saltzberg,Michalis Bachtis,0,1524
+A5081037967,A5107410715,David Saltzberg,Michalis Bachtis,0,1303
 A5081815930,A5090707978,Jacob Bedrossian,Andrea Bertozzi,1,0
 A5084238607,A5088607319,Abby Kavner,Ni Ni,1,0
-A5084906314,A5112367414,Alexander M. Spokoyny,Jose A. Rodriguez,3,0
+A5084906314,A5112367414,Alexander M. Spokoyny,Jose A. Rodriguez,4,0
 A5086448413,A5091765956,Yi Tang,Neil K. Garg,22,0
 A5086448413,A5112367414,Yi Tang,Jose A. Rodriguez,6,0
 A5090650225,A5112367414,Steven G. Clarke,Jose A. Rodriguez,1,0
-A5091187621,A5102781759,Michael Fitzgerald,James Larkin,61,0
+A5091187621,A5102781759,Michael Fitzgerald,James Larkin,64,0
